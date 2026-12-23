@@ -1,6 +1,6 @@
 # Textos de la interfaz (menú, botones). Rara vez hay que tocarlos.
 es:
-  nav: { home: Inicio, research: Investigación, publications: Publicaciones, materials: Materiales, cv: CV }
+  nav: { home: Inicio, research: Líneas de investigación, publications: Publicaciones, materials: Materiales, cv: CV }
   other: English
   skip: Ir al contenido
   shelf_pubs: Artículos en revistas
