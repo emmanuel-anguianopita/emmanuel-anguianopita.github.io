@@ -1,0 +1,9 @@
+---
+layout: default
+---
+{%- assign l = page.lang -%}{%- assign ui = site.data.ui[l] -%}
+<div class="head band"><h1>{{ page.title }}</h1><p>{{ ui.lead.materials }}</p></div>
+<div class="band after">{% for c in site.data.materials %}
+<section class="line course" id="{{ c.id }}"><div><h2>{{ c.title[l] | escape }}</h2><p class="meta">{{ c.meta[l] | escape }}<br>{{ ui.langs[c.lang] }}</p>{% if c.syllabus %}<a class="btn" href="{{ c.syllabus | relative_url }}">{{ ui.syllabus }}</a>{% endif %}</div>
+<div><p class="big">{{ c.text[l] | escape }}</p>
+<ol class="ses">{% for s in c.sessions %}<li><span class="n">{% if s.n != '+' %}<span class="vh">{{ ui.session }} </span>{{ s.n }}{% endif %}</span><div><h3>{{ s.title[l] | escape }}</h3><p class="files">{% for i in s.items %}<a class="k-{{ i.kind }}" href="{% if i.url contains '://' %}{{ i.url | escape }}{% else %}{{ i.url | relative_url }}{% endif %}">{% if i.label %}{% unless i.kind == 'guide' %}{{ ui.kinds[i.kind] }}: {% endunless %}{{ i.label[l] | escape }}{% else %}{{ ui.kinds[i.kind] }}{% endif %}</a> {% endfor %}</p></div></li>{% endfor %}</ol></div></section>{% endfor %}</div>

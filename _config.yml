@@ -1,0 +1,7 @@
+# Configuración técnica. Para cambiar tu contenido, edita los archivos de _data/.
+# No hace falta escribir aquí tu dominio: GitHub Pages lo pone solo.
+title: Javier Emmanuel Anguiano Pita
+theme: null
+plugins:
+  - jekyll-sitemap
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]

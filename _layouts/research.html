@@ -1,0 +1,8 @@
+---
+layout: default
+---
+{%- assign l = page.lang -%}{%- assign ui = site.data.ui[l] -%}
+<div class="head band"><h1>{{ page.title }}</h1><p>{{ ui.lead.research }}</p></div>
+<div class="band after">{% for x in site.data.research %}
+<section class="line" id="{{ x.title.es | slugify: 'latin' }}"><h2>{{ x.title[l] | escape }}</h2><div><p class="big">{{ x.text[l] | escape }}</p>
+<h3>{{ ui.related }}</h3><ul>{% for id in x.publications %}{% assign q = site.data.publications | where: 'id', id | first %}{% if q %}<li><a href="{% include href.html key='publications' lang=l %}#{{ q.id }}">{{ q.title[l] | escape }}</a> ({{ q.year }}{% if q.type == 'wip' %}, {{ ui.types.wip | downcase }}{% elsif q.status %}, {{ q.status[l] | downcase }}{% endif %})</li>{% endif %}{% endfor %}</ul></div></section>{% endfor %}</div>

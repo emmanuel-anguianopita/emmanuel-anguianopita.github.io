@@ -1,0 +1,37 @@
+---
+layout: default
+---
+{%- assign l = page.lang -%}{%- assign ui = site.data.ui[l] -%}{%- assign p = site.data.profile -%}
+{%- assign pubs = site.data.publications -%}
+<section class="hero wall band">
+<div class="hi"><h1>{{ p.name | escape }}</h1>
+<p class="role">{{ p.role[l] | escape }}<br>{{ p.affiliation[l] | escape }}</p>
+<p>{{ p.intro[l] | escape }}</p></div>
+<div class="case">
+{% assign arts = pubs | where: 'type', 'article' -%}
+<div class="shelf">{% for x in arts limit:12 %}<a class="book c{% cycle 'c':'1','2','3','4','5','2','1','5','3','4' %} h{% cycle 'a':'1','4','2','5','3','2','4' %}" href="{% include href.html key='publications' lang=l %}#{{ x.id }}" title="{{ x.title[l] | escape }}"><span>{{ x.spine[l] | default: x.title[l] | escape }}</span><small>{{ x.year }}</small></a>{% endfor %}</div>
+<a class="plank" href="{% include href.html key='publications' lang=l %}"><span>{{ ui.shelf_pubs }}</span></a>
+<div class="shelf">{% for c in site.data.materials %}{% assign ci = forloop.index %}{% for s in c.sessions %}{% if s.spine %}<a class="box c{% if ci == 1 %}1{% else %}5{% endif %}" href="{% include href.html key='materials' lang=l %}#{{ c.id }}"><span>{{ s.spine[l] | escape }}</span></a>{% endif %}{% endfor %}{% endfor %}</div>
+<a class="plank" href="{% include href.html key='materials' lang=l %}"><span>{{ ui.shelf_mats }}</span></a>
+</div>
+</section>
+<section class="band about">
+<h2>{{ ui.about }}</h2>
+{% if p.photo and p.photo != '' %}<img src="{{ '/assets/' | append: p.photo | relative_url }}" alt="{{ p.name | escape }}" width="640" height="600">{% endif %}
+<div><p class="big">{{ p.bio[l] | escape }}</p><p><b>{{ ui.interests }}:</b> {{ p.interests[l] | join: ', ' | downcase }}.</p></div>
+</section>
+<section class="band tint">
+<h2>{{ ui.nav.research }}</h2>
+<div class="lines two">{% for x in site.data.research %}<div><h3><a href="{% include href.html key='research' lang=l %}#{{ x.title.es | slugify: 'latin' }}">{{ x.title[l] | escape }}</a></h3><p>{{ x.text[l] | escape }}</p></div>{% endfor %}</div>
+</section>
+<section class="band split">
+<div><h2>{{ ui.recent }}</h2>
+{% for x in pubs %}{% if x.featured %}{% include pub.html x=x short=true %}{% endif %}{% endfor %}
+<p><a class="more" href="{% include href.html key='publications' lang=l %}">{{ ui.all_pubs }}</a></p></div>
+<div><h2>{{ ui.talks }}</h2><dl class="news">{% for x in site.data.talks limit:4 %}<dt>{{ x.year }}</dt><dd>{% include talk.html x=x %}</dd>{% endfor %}</dl>
+<p><a class="more" href="{% include href.html key='cv' lang=l %}#presentaciones">{{ ui.all_talks }}</a></p></div>
+</section>
+<section class="band tint">
+<h2>{{ ui.mats }}</h2>
+<div class="lines two">{% for c in site.data.materials %}<div><h3>{{ c.title[l] | escape }}</h3><p class="meta">{{ c.meta[l] | escape }}</p><p>{{ c.text[l] | escape }}</p><a class="btn" href="{% include href.html key='materials' lang=l %}#{{ c.id }}">{{ ui.see_mats }}<span class="vh">: {{ c.title[l] | escape }}</span></a></div>{% endfor %}</div>
+</section>

@@ -1,0 +1,13 @@
+---
+layout: default
+---
+{%- assign l = page.lang -%}{%- assign ui = site.data.ui[l] -%}{%- assign p = site.data.profile -%}
+<div class="head band"><h1>{{ p.name | escape }}</h1><p>{{ p.role[l] | escape }}. {{ p.affiliation[l] | escape }}. {{ p.place[l] | escape }}.</p>
+{% if p.cv_pdf[l] and p.cv_pdf[l] != '' %}<a class="btn" data-pdf href="{{ '/files/' | append: p.cv_pdf[l] | relative_url }}">{{ ui.pdf }}</a>{% endif %}</div>
+<div class="band after">
+{% for s in site.data.cv %}{% assign auto = s.auto %}<section class="line cv" id="{{ s.title.es | slugify: 'latin' }}"><h2>{{ s.title[l] | default: s.title | escape }}</h2>
+{% if s.prose %}<p>{{ s.prose[l] | escape }}</p>
+{% elsif auto == 'talks' %}<dl>{% for x in site.data.talks %}<dt>{{ x.year }}</dt><dd>{% include talk.html x=x %}</dd>{% endfor %}</dl>
+{% elsif auto %}<dl>{% for x in site.data.publications %}{% if x.type == auto %}<dt>{{ x.year }}</dt><dd><b>{{ x.title[l] | escape }}</b><br>{{ x.authors[l] | default: x.authors | escape }}{% if x.type != 'wip' %} {% include ref.html x=x %}.{% endif %}{% if x.status %} {{ x.status[l] | escape }}.{% endif %}{% if x.url %} <a href="{{ x.url | escape }}">{{ ui.read }}<span class="vh">: {{ x.title[l] | escape }}</span></a>{% endif %}</dd>{% endif %}{% endfor %}</dl>
+{% else %}<dl>{% for x in s.items %}<dt>{{ x.when[l] | default: x.when | escape }}</dt><dd><b>{{ x.what[l] | default: x.what | escape }}</b>{% if x.where %}<br>{{ x.where[l] | default: x.where | escape }}{% endif %}{% if x.text %}<br><span class="meta">{{ x.text[l] | escape }}</span>{% endif %}{% if x.url %}<br><a href="{{ x.url | escape }}">{{ x.link[l] | default: ui.read }}<span class="vh">: {{ x.what[l] | default: x.what | escape }}</span></a>{% endif %}</dd>{% endfor %}</dl>{% endif %}</section>{% endfor %}
+</div>

@@ -1,0 +1,27 @@
+{%- assign x = include.x -%}{%- assign lb = '{' -%}{%- assign rb = '}' -%}
+<article class="pub"{% unless include.short %} id="{{ x.id }}"{% endunless %} data-kind="{{ x.type }}">
+<h3 class="t"{% if x.lang != l and x.title.es == x.title.en %} lang="{{ x.lang }}"{% endif %}>{{ x.title[l] | escape }}</h3>
+<p>{{ x.authors[l] | default: x.authors | escape }} ({{ x.year }})</p>
+{% if x.type != 'wip' %}<p class="meta">{% include ref.html x=x %}</p>{% endif %}
+{% if x.status %}<p class="meta"><b>{{ x.status[l] | escape }}</b></p>{% endif %}
+{% unless include.short %}{% if l == 'en' and x.lang == 'es' and x.type != 'wip' %}<p class="meta">{{ ui.original }} <span lang="es">“{{ x.title.es | escape }}”</span></p>{% endif %}{% endunless %}
+<div class="acts">
+{% if x.url %}<a href="{{ x.url | escape }}">{{ ui.read }}<span class="vh">: {{ x.title[l] | escape }}</span></a>{% endif %}
+{% unless include.short or x.type == 'wip' %}<details><summary>{{ ui.cite }}</summary>
+{% assign ba = x.authors.es | default: x.authors | replace: '., ', '. and ' | replace: ' y ', ' and ' -%}
+{% assign bt = x.title[x.lang] -%}
+<pre>@{% if x.type == 'article' %}article{% else %}incollection{% endif %}{{ lb }}anguiano_{{ x.id | replace: '-', '_' }},
+  title = {{ lb }}{{ bt | escape }}{{ rb }},
+  author = {{ lb }}{{ ba | escape }}{{ rb }},
+{% if x.type == 'article' %}  journal = {{ lb }}{{ x.journal | escape }}{{ rb }},
+  volume = {{ lb }}{{ x.volume }}{{ rb }},
+{% if x.number != '' %}  number = {{ lb }}{{ x.number }}{{ rb }},
+{% endif %}{% else %}  booktitle = {{ lb }}{{ x.book | escape }}{{ rb }},
+{% if x.publisher %}  publisher = {{ lb }}{{ x.publisher.es | default: x.publisher | escape }}{{ rb }},
+{% endif %}{% endif %}{% if x.pages %}  pages = {{ lb }}{{ x.pages | replace: '–', '--' }}{{ rb }},
+{% endif %}{% if x.url contains 'doi.org/' %}  doi = {{ lb }}{{ x.url | split: 'doi.org/' | last }}{{ rb }},
+{% endif %}  year = {{ lb }}{{ x.year }}{{ rb }}
+}</pre>
+<button type="button" data-copy="{{ ui.copied }}">{{ ui.copy }}</button></details>{% endunless %}
+</div>
+</article>

@@ -1,0 +1,159 @@
+# Tu CV por secciones. Las publicaciones y presentaciones salen solas de
+# publications.yml y talks.yml, en el lugar donde dice "auto".
+# where: institución · text: descripción · url: enlace
+
+- title: { es: Educación, en: Education }
+  items:
+    - when: 2018–2022
+      what: { es: Doctorado en Estudios Económicos, en: Ph.D. in Economic Studies }
+      where: { es: Universidad de Guadalajara, en: University of Guadalajara }
+      text: { es: "Tesis: Ensayos sobre la integración económica en América del Norte. Director: Dr. Antonio Ruiz Porras.", en: "Dissertation: Essays on Economic Integration in North America. Advisor: Dr. Antonio Ruiz Porras." }
+      url: https://riudg.udg.mx/handle/20.500.12104/92286
+      link: { es: Ver la tesis, en: See the dissertation }
+    - when: 2015–2017
+      what: { es: Maestría en Economía, en: M.A. in Economics }
+      where: { es: Universidad de Guadalajara, en: University of Guadalajara }
+    - when: 2010–2014
+      what: { es: Licenciatura en Economía, en: B.A. in Economics }
+      where: { es: Universidad de Guadalajara, en: University of Guadalajara }
+
+- title: { es: Experiencia académica, en: Academic experience }
+  items:
+    - when: { es: Mayo 2024–Actual, en: May 2024–Present }
+      what: { es: Investigador posdoctoral, en: Postdoctoral Researcher }
+      where: { es: SECIHTI–Universidad de Guadalajara, en: SECIHTI–University of Guadalajara }
+      text: { es: "Desarrollo de investigaciones sobre los vínculos entre el comercio, el crecimiento económico y el medio ambiente con énfasis en México y América del Norte.", en: "Research on the links between trade, economic growth, and the environment, with emphasis on Mexico and North America." }
+    - when: { es: Ago 2020–Feb 2024, en: Aug 2020–Feb 2024 }
+      what: { es: Asistente de investigación (análisis de política macroeconómica), en: Research Assistant (macroeconomic policy analysis) }
+      where: { es: "Plataforma Economía de Jalisco, Universidad de Guadalajara", en: "Jalisco Economy Platform, University of Guadalajara" }
+      text: { es: "Proyecciones trimestrales de PIB, inflación y pobreza laboral; boletines de coyuntura y contribución a estudios sobre el impacto de la COVID-19 a nivel estatal y nacional.", en: "Quarterly projections of GDP, inflation, and labor poverty; economic outlook bulletins and contributions to studies on the impact of COVID-19 at the state and national levels." }
+
+- title: { es: Experiencia profesional, en: Professional experience }
+  items:
+    - when: { es: Jun 2023–Abr 2024, en: Jun 2023–Apr 2024 }
+      what: { es: Analista de auditoría de desempeño, en: Performance Audit Analyst }
+      where: { es: Auditoría Superior del Estado de Jalisco, en: State Audit Office of Jalisco (ASEJ) }
+      text: { es: "Evaluación del gasto público estatal, auditorías de desempeño y elaboración de informes con recomendaciones.", en: "Evaluation of state public expenditure, performance audits, and preparation of recommendation reports." }
+    - when: { es: Nov 2017–May 2018, en: Nov 2017–May 2018 }
+      what: { es: Científico de datos y analista de la hacienda pública, en: Data Scientist and Public Finance Analyst }
+      where: { es: Instituto para el Desarrollo Técnico de las Haciendas Públicas (INDETEC), en: Institute for the Technical Development of Public Finance (INDETEC) }
+      text: { es: "Análisis de indicadores fiscales y modelado de bases de datos de finanzas estatales y municipales.", en: "Analysis of fiscal indicators and modeling of state and municipal public finance databases." }
+    - when: Jun 2017–Nov 2017
+      what: { es: Jefe de departamento de indicadores de desempeño, en: Head of Performance Indicators Department }
+      where: { es: Comisión Nacional Forestal (CONAFOR), en: National Forestry Commission (CONAFOR) }
+      text: { es: "Diseño de la matriz de indicadores para resultados 2018 y del programa anual de trabajo.", en: "Design of the 2018 results indicators matrix and the annual work plan." }
+
+- title: { es: Afiliaciones académicas, en: Academic affiliations }
+  items:
+    - when: { es: 2022–Actual, en: 2022–Present }
+      what: { es: Red de Economía Cuantitativa y Desarrollo Económico (UDG), en: Network of Quantitative Economics and Economic Development (UDG) }
+    - when: { es: 2018–Actual, en: 2018–Present }
+      what: { es: Centro de Investigación de Teoría Económica (UDG), en: Research Center in Economic Theory (UDG) }
+
+- title: { es: Distinciones y becas, en: Honors and fellowships }
+  items:
+    - when: 2024–2027
+      what: { es: "Sistema Nacional de Investigadoras e Investigadores (SNII), Nivel Candidato", en: "National System of Researchers (SNII), Candidate Level" }
+    - when: 2024–2028
+      what: { es: Beca de estancia posdoctoral por México (SECIHTI), en: Postdoctoral research fellowship (SECIHTI) }
+    - when: 2022–2023
+      what: Emerging Scholars from Emerging Markets Fellowship (AIB)
+    - when: 2015–2022
+      what: { es: "Beca de estudios de posgrado, maestría y doctorado (SECIHTI)", en: "Graduate studies fellowship, M.A. and Ph.D. (SECIHTI)" }
+    - when: 2015–2019
+      what: { es: Beca Fundación TELMEX a la excelencia académica, en: TELMEX Foundation academic excellence fellowship }
+    - when: { es: Otoño 2013, en: Fall 2013 }
+      what: { es: Motivación a la investigación PROSNI (SECIHTI), en: Research incentive PROSNI (SECIHTI) }
+
+- title: { es: Artículos en revistas, en: Journal articles }
+  auto: article
+- title: { es: Capítulos de libro, en: Book chapters }
+  auto: chapter
+- title: { es: Investigaciones en desarrollo, en: Work in progress }
+  auto: wip
+
+- title: { es: "Cursos y diplomados, Universidad de Guadalajara", en: "Courses and diploma programs, University of Guadalajara" }
+  items:
+    - when: { es: Verano 2026, en: Summer 2026 }
+      what: { es: Econometría aplicada, en: Applied Econometrics }
+      where: { es: Doctorado en Estudios Económicos, en: Ph.D. Program in Economic Studies }
+    - when: 2026
+      what: { es: Estructura de bases de datos, en: Database Structure }
+      where: { es: Diplomado Desempeño para Gobiernos Municipales 26B, en: Diploma in Performance for Municipal Governments 26B }
+    - when: 2025
+      what: { es: Economía internacional (profesor titular), en: International Economics (lecturer) }
+      where: { es: Doctorado en Estudios Económicos, en: Ph.D. Program in Economic Studies }
+    - when: { es: Invierno 2025, en: Winter 2025 }
+      what: { es: Programación en R para ciencias sociales (instructor), en: Programming in R for Social Sciences (instructor) }
+      where: { es: Doctorado en Estudios Económicos, en: Ph.D. Program in Economic Studies }
+    - when: { es: Primavera 2021, en: Spring 2021 }
+      what: { es: Introducción a series de tiempo (instructor), en: Introduction to Time Series (instructor) }
+      where: { es: Diplomado, en: Diploma program }
+    - when: { es: Primavera 2020, en: Spring 2020 }
+      what: { es: Introducción a los sistemas de información (instructor), en: Introduction to Information Systems (instructor) }
+      where: { es: Diplomado, en: Diploma program }
+    - when: 2019–2022
+      what: { es: Econometría financiera (instructor adjunto), en: Financial Econometrics (adjunct instructor) }
+      where: { es: Diplomado, en: Diploma program }
+    - when: 2018–2022
+      what: { es: Econometría I (asistente de profesor), en: Econometrics I (teaching assistant) }
+      where: { es: Diplomado, en: Diploma program }
+
+- title: { es: Dirección de tesis y mentorías, en: Thesis supervision and mentoring }
+  items:
+    - when: 2020–2026
+      what: { es: "Dirección de tesis de licenciatura: 5 titulados", en: "Undergraduate theses supervised: 5 graduates" }
+    - when: { es: En desarrollo, en: In progress }
+      what: { es: "Dirección de tesis de la Especialidad en Desarrollo y Mejora de la Gestión en los Gobiernos Locales (PLAI): 2", en: "Theses supervised in the Specialization in Development and Improvement of Management in Local Governments (PLAI): 2" }
+    - when: 2020–2022
+      what: { es: Programa de mentorías para tesis de licenciatura (organizador), en: Undergraduate thesis mentoring program (organizer) }
+    - when: { es: Primavera 2019, en: Spring 2019 }
+      what: { es: Programa de mentorías para estudiantes de maestría (mentor), en: Master's student mentoring program (mentor) }
+
+- title: { es: Consultorías (Gobierno), en: Government consulting }
+  items:
+    - when: 2019
+      what: { es: Estudio acerca de la deuda pública municipal en Jalisco 2012-2016, en: Study on municipal public debt in Jalisco 2012–2016 }
+      where: { es: Auditoría Superior del Estado de Jalisco (ASEJ), en: State Audit Office of Jalisco (ASEJ) }
+      text: { es: "Con N. García Vázquez, R. Arias de la Mora y A. Ruiz Porras.", en: "With N. García Vázquez, R. Arias de la Mora and A. Ruiz Porras." }
+      url: https://asej.gob.mx/publicaciones/sites/default/files/investigaciones/DEUDAPUBLICAMUNICIPAL_1.pdf
+    - when: 2019
+      what: { es: Estudio acerca del gasto público municipal en Jalisco 2012-2016, en: Study on municipal public expenditure in Jalisco 2012–2016 }
+      where: { es: Auditoría Superior del Estado de Jalisco (ASEJ), en: State Audit Office of Jalisco (ASEJ) }
+      text: { es: "Con N. García Vázquez, R. Arias de la Mora y A. Ruiz Porras.", en: "With N. García Vázquez, R. Arias de la Mora and A. Ruiz Porras." }
+      url: https://asej.gob.mx/publicaciones/sites/default/files/investigaciones/ESTUDIO%20GASTO%20P%C3%9ABLICO%20MUNICIPAL%202012-2016_0.pdf
+    - when: 2018
+      what: { es: Evaluación Específica de Desempeño del Fondo de Aportaciones para los Servicios de Salud (FASSA), en: Specific Performance Evaluation of the Health Services Contribution Fund (FASSA) }
+      where: { es: Gobierno del Estado de Jalisco, en: Government of Jalisco }
+      text: { es: "Con N. García Vázquez y R. Arias de la Mora.", en: "With N. García Vázquez and R. Arias de la Mora." }
+      url: https://evalua.jalisco.gob.mx/wp-content/uploads/2023/07/Evaluacion-FASSA-2017-2018.pdf
+
+- title: { es: Divulgación, en: Outreach }
+  items:
+    - when: 2024
+      what: { es: Los Organismos Autónomos y el Desarrollo Económico de México, en: Autonomous public bodies and Mexico's economic development }
+      where: { es: "Boletín de Indicadores del Entorno Económico, Universidad Autónoma de Nuevo León, octubre de 2024, pp. 5–16", en: "Boletín de Indicadores del Entorno Económico, Universidad Autónoma de Nuevo León, October 2024, pp. 5–16" }
+      text: { es: "Con A. Ruiz Porras.", en: "With A. Ruiz Porras." }
+      url: https://icpnl.tebiko.site/wp-content/uploads/2024/11/IEE-Octubre-2024.pdf
+    - when: 2022
+      what: { es: "Efectos del TMEC en México: expectativas y tendencias recientes", en: "Effects of the USMCA on Mexico: expectations and recent trends" }
+      where: { es: "UdeGTV, Universidad de Guadalajara, 12 de septiembre de 2022", en: "UdeGTV, University of Guadalajara, September 12, 2022" }
+      url: https://www.youtube.com/watch?v=8klawXKslSg
+      link: { es: Ver el video, en: Watch the video }
+    - when: { es: 2020–Feb 2024, en: 2020–Feb 2024 }
+      what: { es: Boletín económico quincenal, en: Biweekly economic bulletin }
+      where: { es: "Plataforma Economía de Jalisco, Universidad de Guadalajara", en: "Jalisco Economy Platform, University of Guadalajara" }
+
+- title: { es: Presentaciones, en: Presentations }
+  auto: talks
+
+- title: { es: Arbitraje, en: Peer review }
+  prose:
+    es: "Asian Journal of Agricultural Extension, Economics & Sociology; Cuadernos de Economía (Colombia); Economic Change and Restructuring; Editorial Institución Universitaria Grancolombiano; International Journal of Interdisciplinary Social Sciences; Revista Análisis Económico (UAM, México); Revista de Análisis Económico (Chile); Revista de Ciencias Sociales y Economía (Ecuador); Revista de Economía Coyuntural (Bolivia); Revista Finanzas y Política Económica."
+    en: "Asian Journal of Agricultural Extension, Economics & Sociology; Cuadernos de Economía (Colombia); Economic Change and Restructuring; Editorial Institución Universitaria Grancolombiano; International Journal of Interdisciplinary Social Sciences; Revista Análisis Económico (UAM, Mexico); Revista de Análisis Económico (Chile); Revista de Ciencias Sociales y Economía (Ecuador); Revista de Economía Coyuntural (Bolivia); Revista Finanzas y Política Económica."
+
+- title: { es: Idiomas, en: Languages }
+  prose: { es: "Español (nativo), inglés (profesional), alemán (básico).", en: "Spanish (native), English (professional), German (basic)." }
+
+- title: { es: Software, en: Software }
+  prose: { es: "R, Stata, Python, EViews, MATLAB, LaTeX, Quarto, Git y GitHub.", en: "R, Stata, Python, EViews, MATLAB, LaTeX, Quarto, Git, and GitHub." }

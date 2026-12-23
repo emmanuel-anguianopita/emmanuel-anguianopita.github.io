@@ -1,0 +1,1 @@
+{%- assign x = include.x -%}{% if x.title %}<b lang="en">{{ x.title | escape }}</b><br>{% endif %}{{ x.event[l] | default: x.event | escape }}{% if x.video %}. <a href="{{ x.video | escape }}">{{ ui.watch }}</a>{% endif %}

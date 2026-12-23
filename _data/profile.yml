@@ -1,0 +1,35 @@
+# Tus datos. "es" es el texto en español y "en" el texto en inglés.
+name: Javier Emmanuel Anguiano Pita
+role:
+  es: Investigador posdoctoral
+  en: Postdoctoral Researcher
+affiliation:
+  es: Doctorado en Estudios Económicos, CUCEA, Universidad de Guadalajara
+  en: Ph.D. Program in Economic Studies, CUCEA, University of Guadalajara
+place:
+  es: Zapopan, Jalisco, México
+  en: Zapopan, Jalisco, Mexico
+intro:
+  es: Estudio la integración económica y financiera entre México, Estados Unidos y Canadá. Aquí puedes consultar mis publicaciones y descargar los materiales de mis cursos.
+  en: I study economic and financial integration among Mexico, the United States, and Canada. Here you can browse my publications and download my course materials.
+bio:
+  es: Investigador posdoctoral especializado en la integración económica y financiera entre México, Estados Unidos y Canadá. Estudio la transmisión internacional de choques macroeconómicos, la integración financiera regional y la relación entre crecimiento económico y medio ambiente. He colaborado con instituciones públicas de México en temas de finanzas públicas y evaluación del desempeño.
+  en: Postdoctoral researcher specializing in economic and financial integration among Mexico, the United States, and Canada. I study the cross-border transmission of macroeconomic shocks, regional financial integration, and the relationship between economic growth and the environment. I have worked with public institutions in Mexico on public finance and performance evaluation.
+interests:
+  es: [Macroeconomía, Economía internacional, Economía aplicada]
+  en: [Macroeconomics, International economics, Applied economics]
+photo: foto.jpg
+email: je.ptt@hotmail.com
+
+# Los PDF del CV están en files/. Para actualizarlos, súbelos con el mismo nombre.
+cv_pdf:
+  es: CV_Javier_Emmanuel_Anguiano_Pita_ES.pdf
+  en: CV_Javier_Emmanuel_Anguiano_Pita_EN.pdf
+
+# icon: orcid | googlescholar | github | x | (vacío)
+links:
+  - { label: ORCID, icon: orcid, url: "https://orcid.org/0000-0002-3902-534X" }
+  - { label: Google Scholar, icon: googlescholar, url: "https://scholar.google.com/citations?user=VnF9P6cAAAAJ" }
+  - { label: GitHub, icon: github, url: "https://github.com/eanguianopita" }
+  - { label: LinkedIn, url: "https://www.linkedin.com/in/anguianopita/" }
+  - { label: X, icon: x, url: "https://x.com/eanguiano92" }

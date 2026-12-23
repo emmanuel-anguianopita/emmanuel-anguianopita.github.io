@@ -1,0 +1,103 @@
+# Materiales por curso y sesión. Los archivos viven en docs/ (mismas direcciones que el sitio anterior).
+# kind: slides | exercises | reading | data | code | guide
+# url acepta una ruta del sitio (/docs/...) o una dirección completa (https://...).
+# spine es la etiqueta de la caja en el estante de la portada.
+
+- id: economia-internacional
+  title: { es: "Economía internacional: teorías y evidencias empíricas", en: "International Economics: Theories and Empirical Evidence" }
+  text: { es: "Por qué comercian los países, quién gana y quién pierde, y cómo influyen las políticas públicas. Supone cursos previos de microeconomía, macroeconomía y nociones de econometría.", en: "Why countries trade, who gains and who loses, and how public policy shapes trade. Assumes earlier courses in microeconomics and macroeconomics and some econometrics." }
+  meta: { es: "Doctorado en Estudios Económicos, 2025", en: "Ph.D. Program in Economic Studies, 2025" }
+  lang: es
+  license: CC BY 4.0
+  syllabus: "/docs/Economia_internacional/Syllabus/Syllabus_Clase_EcoInt.pdf"
+  sessions:
+    - n: "1"
+      title: { es: "Introducción a la economía internacional", en: "Introduction to international economics" }
+      items:
+        - { kind: slides, url: "/docs/Economia_internacional/Slides/01-intro.html" }
+    - n: "2–3"
+      title: { es: "Modelo ricardiano", en: "Ricardian model" }
+      spine: { es: "Modelo ricardiano", en: "Ricardian model" }
+      items:
+        - { kind: slides, label: { es: "Autarquía", en: "Autarky" }, url: "/docs/Economia_internacional/Slides/02-ricardian.html" }
+        - { kind: slides, label: { es: "Libre comercio", en: "Free trade" }, url: "/docs/Economia_internacional/Slides/03-ricardian.html" }
+        - { kind: exercises, label: { es: "Ventaja comparativa", en: "Comparative advantage" }, url: "/docs/Economia_internacional/Tareas/Tarea1_Ventaja_comparativa_NA.pdf" }
+        - { kind: reading, url: "/docs/Economia_internacional/Lecturas/Semana_2.txt" }
+    - n: "4"
+      title: { es: "Modelo neoclásico", en: "Neoclassical model" }
+      items:
+        - { kind: slides, url: "/docs/Economia_internacional/Slides/04-standard_trade_model.html" }
+    - n: "5"
+      title: { es: "Modelo de factores específicos", en: "Specific factors model" }
+      items:
+        - { kind: slides, url: "/docs/Economia_internacional/Slides/05-specific_factors.pdf" }
+    - n: "6"
+      title: { es: "Modelo de Heckscher y Ohlin", en: "Heckscher–Ohlin model" }
+      items:
+        - { kind: slides, label: { es: "Teoría", en: "Theory" }, url: "/docs/Economia_internacional/Slides/06-HO_model.pdf" }
+        - { kind: slides, label: { es: "Evidencias empíricas", en: "Empirical evidence" }, url: "/docs/Economia_internacional/Slides/07-HO_empirics.pdf" }
+        - { kind: exercises, label: { es: "Preguntas sobre Trefler (1995)", en: "Questions on Trefler (1995)" }, url: "/docs/Economia_internacional/Tareas/Preguntas%20Modelo%20HOV_Daniel%20Trefler_1995.pdf" }
+        - { kind: reading, url: "/docs/Economia_internacional/Lecturas/Semana_3.txt" }
+    - n: "7"
+      title: { es: "Modelo gravitatorio", en: "Gravity model" }
+      spine: { es: "Modelo de gravedad", en: "Gravity model" }
+      items:
+        - { kind: slides, url: "/docs/Economia_internacional/Slides/08-gravity_model.pdf" }
+        - { kind: data, url: "https://drive.google.com/file/d/18ybWy4FZBVKc24GrX87ylqi6P59UhSqv/view?usp=sharing" }
+        - { kind: code, label: { es: "Selección de países", en: "Country selection" }, url: "/docs/Economia_internacional/Lecturas/Paises.txt" }
+        - { kind: reading, label: { es: "Baldwin (2006)", en: "Baldwin (2006)" }, url: "/docs/Economia_internacional/Lecturas/Semana_5.txt" }
+        - { kind: reading, label: { es: "Brakman y Garretsen (2009)", en: "Brakman and Garretsen (2009)" }, url: "/docs/Economia_internacional/Lecturas/Semana_7.txt" }
+    - n: "8"
+      title: { es: "Competencia monopolística", en: "Monopolistic competition" }
+      items:
+        - { kind: slides, url: "/docs/Economia_internacional/Slides/09-increasing_rts.pdf" }
+    - n: "9"
+      title: { es: "Barreras al comercio", en: "Trade barriers" }
+      spine: { es: "Barreras al comercio", en: "Trade barriers" }
+      items:
+        - { kind: slides, url: "/docs/Economia_internacional/Slides/10-Intro_Barreras_Comercio.pdf" }
+        - { kind: reading, url: "/docs/Economia_internacional/Lecturas/Semana_9.txt" }
+
+- id: programacion-en-r
+  title: { es: "Programación en R para ciencias sociales", en: "Programming in R for Social Sciences" }
+  text: { es: "Un curso para quien nunca ha programado. Se aprende a manejar datos, automatizar tareas repetitivas y hacer gráficos con R.", en: "A course for people who have never programmed. You learn to handle data, automate repetitive tasks and make charts with R." }
+  meta: { es: "Doctorado en Estudios Económicos, invierno 2025", en: "Ph.D. Program in Economic Studies, winter 2025" }
+  lang: es
+  license: CC BY 4.0
+  sessions:
+    - n: "1"
+      title: { es: "Introducción a R y RStudio", en: "Introduction to R and RStudio" }
+      spine: { es: "Primeros pasos en R", en: "First steps in R" }
+      items:
+        - { kind: slides, url: "/docs/curso_R/Slides/01-Intro_R_noanswers.html" }
+        - { kind: data, url: "/docs/curso_R/Datos/IMDB.csv" }
+    - n: "2"
+      title: { es: "Manipulación de datos con Tidyverse", en: "Data wrangling with Tidyverse" }
+      spine: { es: "Datos con Tidyverse", en: "Data with Tidyverse" }
+      items:
+        - { kind: slides, url: "/docs/curso_R/Slides/03-Manipulacion_datos_tidyverse_noanswers.html" }
+        - { kind: data, url: "/docs/curso_R/Datos/Tidyverse.zip" }
+        - { kind: exercises, label: { es: "Tidyverse", en: "Tidyverse" }, url: "/docs/curso_R/Slides/3_1_Ejercicios_tidyverse.html" }
+        - { kind: exercises, label: { es: "dplyr", en: "dplyr" }, url: "/docs/curso_R/Slides/Ejercicio_manipulaci%C3%B3n_dplyr.html" }
+    - n: "3"
+      title: { es: "Programación funcional y gráficos básicos", en: "Functional programming and basic charts" }
+      items:
+        - { kind: slides, url: "/docs/curso_R/Slides/02-Estructura_control_noanswers.html" }
+        - { kind: data, url: "/docs/curso_R/Datos/PIBE_2020-2023.csv" }
+        - { kind: exercises, label: { es: "Gráficas con R base", en: "Charts in base R" }, url: "/docs/curso_R/Slides/Ejercicios_Graficas_R_base.html" }
+    - n: "4"
+      title: { es: "Visualización de datos", en: "Data visualization" }
+      spine: { es: "Gráficos en R", en: "Charts in R" }
+      items:
+        - { kind: slides, url: "/docs/curso_R/Slides/04-Visualizacion_datos_noanswers.html" }
+        - { kind: data, url: "/docs/curso_R/Datos/Data_visualization.zip" }
+    - n: "+"
+      title: { es: "Guías rápidas", en: "Cheat sheets" }
+      items:
+        - { kind: guide, label: { es: "R base", en: "R base" }, url: "/docs/curso_R/cheatsheets/baser.pdf" }
+        - { kind: guide, label: { es: "RStudio", en: "RStudio" }, url: "/docs/curso_R/cheatsheets/rstudio.pdf" }
+        - { kind: guide, label: { es: "readr", en: "readr" }, url: "/docs/curso_R/cheatsheets/readr.pdf" }
+        - { kind: guide, label: { es: "dplyr", en: "dplyr" }, url: "/docs/curso_R/cheatsheets/dplyr.pdf" }
+        - { kind: guide, label: { es: "tidyr", en: "tidyr" }, url: "/docs/curso_R/cheatsheets/tidyr.pdf" }
+        - { kind: guide, label: { es: "ggplot2", en: "ggplot2" }, url: "/docs/curso_R/cheatsheets/ggplot2.pdf" }
+        - { kind: guide, label: { es: "R Markdown", en: "R Markdown" }, url: "/docs/curso_R/cheatsheets/rmarkdown.pdf" }

@@ -1,0 +1,58 @@
+# Presentaciones, de la más reciente a la más antigua. La portada muestra las cuatro primeras.
+
+- year: 2026
+  event: { es: "V Seminario Internacional de Investigación en Economía, Sustentabilidad y Desarrollo (Universidad Autónoma de Zacatecas)", en: "V International Research Seminar on Economics, Sustainability and Development (Universidad Autónoma de Zacatecas)" }
+- year: 2026
+  event: { es: "Seminario de Investigación Económica (UDG)", en: "Economic Research Seminar (UDG)" }
+- year: 2025
+  event: { es: "2.ª Jornada de Difusión y Divulgación de las Ciencias Económico-Administrativas (UDG)", en: "2nd Dissemination Conference in Economic and Administrative Sciences (UDG)" }
+  video: "https://fb.watch/uohEMMzBwJ/"
+- year: 2025
+  event: { es: "Seminario de Economía Matemática 2025 (UNAM)", en: "Mathematical Economics Seminar 2025 (UNAM)" }
+- year: 2025
+  event: { es: "17.º Seminario de Economía Pública Local (IPN)", en: "17th Seminar on Local Public Economics (IPN)" }
+- year: 2024
+  event: { es: "II Seminario Internacional de Economía y Finanzas Cuantitativas (UDG)", en: "II International Seminar on Quantitative Economics and Finance (UDG)" }
+  video: "https://fb.watch/uohEMMzBwJ/"
+- year: 2024
+  event: { es: "XXXII Coloquio Mexicano de Economía Matemática y Econometría (Universidad Veracruzana)", en: "XXXII Mexican Colloquium on Mathematical Economics and Econometrics (Universidad Veracruzana)" }
+- year: 2023
+  event: { es: "Conversatorio Internacional de Economía: Retos, Desafíos y Propuestas para el Desarrollo (UDG)", en: "International Colloquium on Economics: Challenges and Proposals for Development (UDG)" }
+  video: "https://www.facebook.com/100042064165893/videos/192151093685754"
+- year: 2022
+  title: "International shock transmission in a globalized economy: Evidence from North American countries"
+  event: { es: "8.º Congreso Anual SobreMéxico (Ibero CDMX)", en: "8th Annual SobreMéxico Congress (Ibero CDMX)" }
+- year: 2022
+  title: "Macroeconomic outlook for western Mexico during the COVID-19 pandemic"
+  event: { es: "VIII Congreso Regional de Economía (Universidad de Sonora)", en: "VIII Regional Economics Congress (Universidad de Sonora)" }
+- year: 2022
+  title: "Regional integration and international transmission of shocks: Evidence from North America"
+  event: { es: "Webinar: Integración Económica en América del Norte (El Colegio de la Frontera Norte)", en: "Webinar: Economic Integration in North America (El Colegio de la Frontera Norte)" }
+  video: "https://www.youtube.com/watch?v=T47NkuPNuds"
+- year: 2022
+  title: "Determinants of the business cycle synchronization in North America"
+  event: { es: "IX Coloquio de la Red de Investigación sobre Fluctuaciones Cíclicas y Crecimiento Económico (El Colegio de la Frontera Norte)", en: "IX Colloquium of the Research Network on Cyclical Fluctuations and Economic Growth (El Colegio de la Frontera Norte)" }
+  video: "https://youtu.be/T47NkuPNuds"
+- year: 2022
+  title: "Uneven economic performance in the aftermath of the COVID-19 pandemic"
+  event: { es: "II Coloquio El Estado de México después de la Pandemia de COVID-19: Efectos y Perspectivas (El Colegio Mexiquense)", en: "II Colloquium: The State of Mexico after the COVID-19 Pandemic (El Colegio Mexiquense)" }
+- year: 2022
+  title: "North America and its linkages with the world: Evidence from a GVAR model"
+  event: { es: "III Network de Métodos Cuantitativos (AFADECO)", en: "III Quantitative Methods Network (AFADECO)" }
+  video: "https://www.facebook.com/afacedo/videos/373662611250452"
+- year: 2022
+  title: "Oil prices and economic activity in Mexico"
+  event: { es: "1.er Congreso de Econofísica (UDG)", en: "1st Congress on Econophysics (UDG)" }
+  video: "https://www.facebook.com/CUCEAPosgrados/videos/673307260466507"
+- year: 2021
+  title: "Determinants of business cycle synchronization in North America"
+  event: { es: "6.º Seminario sobre Desarrollo Económico, Sustentabilidad, Innovación y Tecnología (Universidad de Guanajuato)", en: "6th Seminar on Economic Development, Sustainability, Innovation and Technology (Universidad de Guanajuato)" }
+- year: 2019
+  title: "Market dynamics and integration of the financial markets of the NAFTA countries"
+  event: { es: "6.º Congreso Anual SobreMéxico (Ibero CDMX)", en: "6th Annual SobreMéxico Congress (Ibero CDMX)" }
+- year: 2017
+  title: "Financial market integration in the NAFTA region: An analysis of the money, currency and stock markets"
+  event: { es: "V Jornada Internacional en Relaciones Internacionales y Desarrollo Global (UDG)", en: "V International Conference on International Relations and Global Development (UDG)" }
+- year: 2016
+  title: "Modeling the dynamics, volatilities and interrelations of the Mexican, Brent and WTI oil returns"
+  event: { es: "VI Congreso de Investigación Financiera FIMEF 2016 (Fundación de Investigación IMEF)", en: "VI Financial Research Congress FIMEF 2016 (IMEF Research Foundation)" }

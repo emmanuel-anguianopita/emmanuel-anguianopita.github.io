@@ -1,0 +1,21 @@
+# Líneas de investigación. "publications" enlaza con los id de publications.yml.
+- title: { es: Transmisión de choques macroeconómicos, en: Transmission of macroeconomic shocks }
+  text:
+    es: Cómo los choques de Estados Unidos y los precios del petróleo llegan a la actividad económica de México y de la región, y qué sincroniza los ciclos económicos de América del Norte.
+    en: How US shocks and oil prices reach economic activity in Mexico and the wider region, and what synchronizes business cycles across North America.
+  publications: [articulo-2025-1, articulo-2024-4, articulo-2022-1, articulo-2021-1, capitulo-2021-3, proyecto-2027-1]
+- title: { es: Integración financiera regional, en: Regional financial integration }
+  text:
+    es: Qué tan integrados están los mercados monetarios, cambiarios y bursátiles de América del Norte y de América Latina, y cómo cambia esa integración con el tiempo.
+    en: How integrated the money, currency and stock markets of North America and Latin America are, and how that integration changes over time.
+  publications: [articulo-2024-2, articulo-2020-2, articulo-2019-1, capitulo-2027-1, capitulo-2026-2, capitulo-2021-4, proyecto-2026-1]
+- title: { es: Crecimiento económico y medio ambiente, en: Economic growth and the environment }
+  text:
+    es: Qué determina las emisiones de CO₂ en México y América del Norte, y si el crecimiento económico puede separarse de ellas.
+    en: What drives CO₂ emissions in Mexico and North America, and whether economic growth can be decoupled from them.
+  publications: [articulo-2026-1, capitulo-2026-1, proyecto-2027-2, proyecto-2027-3]
+- title: { es: Economía de los estados de México, en: Mexico's state economies }
+  text:
+    es: Pronósticos y análisis del desempeño económico de Jalisco, Zacatecas y el Estado de México, antes y después de la pandemia de COVID-19.
+    en: Forecasts and analysis of economic performance in Jalisco, Zacatecas and the State of Mexico, before and after the COVID-19 pandemic.
+  publications: [articulo-2024-3, capitulo-2025-1, capitulo-2024-1, capitulo-2024-2, capitulo-2024-3, capitulo-2023-2]

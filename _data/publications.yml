@@ -1,0 +1,396 @@
+# Una entrada por publicación. El orden no importa: el sitio las agrupa por tipo y año.
+# type: article | chapter | wip (en desarrollo)
+# title lleva el título en español y en inglés; lang dice en qué idioma se publicó.
+# spine es el texto corto del lomo en el estante de la portada (solo artículos).
+# featured: true la muestra también en la portada.
+
+- id: articulo-2026-1
+  type: article
+  lang: es
+  title: { es: "Determinantes de las emisiones de CO₂ en América del Norte", en: "Determinants of CO₂ emissions in North America" }
+  spine: { es: "Emisiones de CO₂", en: "CO₂ emissions" }
+  authors: "Anguiano Pita, J.E."
+  year: 2026
+  journal: "Sobre México. Temas de Economía"
+  volume: "1"
+  number: "13"
+  pages: "67–102"
+  url: "https://doi.org/10.48102/rsm.v1i13.192"
+  featured: true
+
+- id: articulo-2025-1
+  type: article
+  lang: en
+  title: { es: "Regional blocs and the transmission of US shocks: A GVAR modeling approach", en: "Regional blocs and the transmission of US shocks: A GVAR modeling approach" }
+  spine: { es: "Bloques y choques", en: "Blocs and US shocks" }
+  authors: { es: "Anguiano Pita, J.E. y Ruiz Porras, A.", en: "Anguiano Pita, J.E. and Ruiz Porras, A." }
+  year: 2025
+  journal: "Journal of Globalization and Development"
+  volume: "16"
+  number: "1"
+  pages: "75–104"
+  url: "https://www.degruyterbrill.com/document/doi/10.1515/jgd-2024-0066/html"
+  featured: true
+
+- id: articulo-2024-1
+  type: article
+  lang: es
+  title: { es: "Evolución y tendencias en la econometría de panel: un análisis de tres décadas de investigación sobre México", en: "Trends in panel econometrics: a three-decade analysis of research on Mexico" }
+  spine: { es: "Econometría de panel", en: "Panel econometrics" }
+  authors: { es: "Anguiano Pita, J.E. y Ruiz Porras, A.", en: "Anguiano Pita, J.E. and Ruiz Porras, A." }
+  year: 2024
+  journal: "Revista Internacional de Filosofía y Epistemología de las Ciencias Económicas"
+  volume: "8"
+  number: "1"
+  pages: "31–50"
+  url: "https://energeia.siame-s.org.mx/Energeia.2024.V8.N1/APorras&EAnguiano3.1.pdf"
+
+- id: articulo-2024-2
+  type: article
+  lang: es
+  title: { es: "La integración de los mercados bursátiles de América Latina antes y durante la pandemia de la COVID-19", en: "Latin American stock market integration before and during the COVID-19 pandemic" }
+  spine: { es: "Bolsas de América Latina", en: "Latin American stocks" }
+  authors: "Anguiano Pita, J.E."
+  year: 2024
+  journal: "Revista de Análisis Económico"
+  volume: "39"
+  number: "2"
+  pages: "3–33"
+  url: "https://www.rae-ear.org/index.php/rae/article/view/1025"
+  featured: true
+
+- id: articulo-2024-3
+  type: article
+  lang: es
+  title: { es: "Economías de los estados del occidente de México y COVID-19", en: "The western state economies of Mexico and COVID-19" }
+  spine: { es: "Occidente de México", en: "Western Mexico" }
+  authors: { es: "Ruiz Porras, A. y Anguiano Pita, J.E.", en: "Ruiz Porras, A. and Anguiano Pita, J.E." }
+  year: 2024
+  journal: "Revista de Economía Pública Local"
+  volume: "6"
+  number: "1"
+  pages: "55–79"
+  url: "https://semepul-aieplac.com.mx/docs_revista6.1/APorras&JAnguiano6.1.pdf"
+
+- id: articulo-2024-4
+  type: article
+  lang: en
+  title: { es: "International transmission of U.S. macroeconomic shocks in the USMCA region", en: "International transmission of U.S. macroeconomic shocks in the USMCA region" }
+  spine: { es: "Choques en el T‑MEC", en: "Shocks in the USMCA" }
+  authors: { es: "Anguiano Pita, J.E. y Ruiz Porras, A.", en: "Anguiano Pita, J.E. and Ruiz Porras, A." }
+  year: 2024
+  journal: "Análisis Económico"
+  volume: "39"
+  number: "100"
+  pages: "7–27"
+  url: "https://doi.org/10.24275/uam/azc/dcsh/ae/2024v39n100/Anguiano"
+
+- id: articulo-2022-1
+  type: article
+  lang: es
+  title: { es: "Determinantes de la sincronización de los ciclos económicos en América del Norte", en: "Determinants of business cycle synchronization in North America" }
+  spine: { es: "Ciclos económicos", en: "Business cycles" }
+  authors: { es: "Anguiano Pita, J.E. y Ruiz Porras, A.", en: "Anguiano Pita, J.E. and Ruiz Porras, A." }
+  year: 2022
+  journal: "Estudios de Economía"
+  volume: "49"
+  number: "1"
+  pages: "63–89"
+  url: "https://estudiosdeeconomia.uchile.cl/index.php/EDE/article/view/67362/70442"
+
+- id: articulo-2021-1
+  type: article
+  lang: es
+  title: { es: "Los precios del petróleo y la actividad económica en México", en: "Oil prices and economic activity in Mexico" }
+  spine: { es: "Petróleo y actividad", en: "Oil and activity" }
+  authors: { es: "Ruiz Porras, A. y Anguiano Pita, J.E.", en: "Ruiz Porras, A. and Anguiano Pita, J.E." }
+  year: 2021
+  journal: "Ensayos. Revista de Economía"
+  volume: "40"
+  number: "2"
+  pages: "159–188"
+  url: "https://doi.org/10.29105/ensayos40.2-3"
+
+- id: articulo-2020-1
+  type: article
+  lang: es
+  title: { es: "Desarrollo financiero y crecimiento económico en América del Norte", en: "Financial development and economic growth in North America" }
+  spine: { es: "Finanzas y crecimiento", en: "Finance and growth" }
+  authors: { es: "Anguiano Pita, J.E. y Ruiz Porras, A.", en: "Anguiano Pita, J.E. and Ruiz Porras, A." }
+  year: 2020
+  journal: "Revista Finanzas y Política Económica"
+  volume: "12"
+  number: "1"
+  pages: "165–199"
+  url: "https://doi.org/10.14718/revfinanzpolitecon.v12.n1.2020.3082"
+
+- id: articulo-2020-2
+  type: article
+  lang: es
+  title: { es: "Dinámicas e integración de los mercados financieros de los países del TLCAN", en: "Market dynamics and integration of the financial markets of the NAFTA countries" }
+  spine: { es: "Mercados del TLCAN", en: "NAFTA markets" }
+  authors: { es: "Anguiano Pita, J.E. y Ruiz Porras, A.", en: "Anguiano Pita, J.E. and Ruiz Porras, A." }
+  year: 2020
+  journal: "Lecturas de Economía"
+  volume: "92"
+  number: ""
+  pages: "67–100"
+  url: "https://doi.org/10.17533/udea.le.n92a03"
+
+- id: articulo-2019-1
+  type: article
+  lang: es
+  title: { es: "La integración financiera de la región del TLCAN: un análisis de los mercados monetarios, cambiarios y bursátiles", en: "Financial market integration in the NAFTA region: an analysis of the money, currency and stock markets" }
+  spine: { es: "Integración financiera", en: "Financial integration" }
+  authors: { es: "Ruiz Porras, A. y Anguiano Pita, J.E.", en: "Ruiz Porras, A. and Anguiano Pita, J.E." }
+  year: 2019
+  journal: "Análisis Económico"
+  volume: "34"
+  number: "87"
+  pages: "9–40"
+  url: "http://analisiseconomico.azc.uam.mx/index.php/rae/article/view/473"
+
+- id: articulo-2016-1
+  type: article
+  lang: es
+  title: { es: "Modelación de las dinámicas, volatilidades e interrelaciones de los rendimientos del petróleo mexicano, BRENT y WTI", en: "Modeling the dynamics, volatilities and interrelations of the Mexican, Brent and WTI oil returns" }
+  spine: { es: "Petróleo: Brent y WTI", en: "Oil: Brent and WTI" }
+  authors: { es: "Ruiz Porras, A. y Anguiano Pita, J.E.", en: "Ruiz Porras, A. and Anguiano Pita, J.E." }
+  year: 2016
+  journal: "Ensayos. Revista de Economía"
+  volume: "35"
+  number: "2"
+  pages: "175–194"
+  url: "https://ensayos.uanl.mx/index.php/ensayos/article/view/10/10"
+
+- id: capitulo-2027-1
+  type: chapter
+  lang: en
+  title: { es: "Long-Term Financial Integration in North America: A Rolling-Window Spearman Correlation Analysis", en: "Long-Term Financial Integration in North America: A Rolling-Window Spearman Correlation Analysis" }
+  authors: { es: "Anguiano Pita, J.E. y Ruiz Porras, A.", en: "Anguiano Pita, J.E. and Ruiz Porras, A." }
+  year: 2027
+  editors: { es: "A. Ruiz Porras y A.I. Castañeda Sabido (Eds.)", en: "A. Ruiz Porras and A.I. Castañeda Sabido (Eds.)" }
+  book: "Economic Integration in the USMCA Region: Studies on Trade, Labor, Digital Markets, Finance, and the Environment"
+  status: { es: "Por aparecer", en: "Forthcoming" }
+
+- id: capitulo-2026-1
+  type: chapter
+  lang: es
+  title: { es: "Determinantes de las emisiones de CO₂ en México", en: "Determinants of CO₂ emissions in Mexico" }
+  authors: "Anguiano Pita, J.E."
+  year: 2026
+  editors: { es: "A. Ruiz Porras y J.E. Anguiano Pita (Eds.)", en: "A. Ruiz Porras and J.E. Anguiano Pita (Eds.)" }
+  book: "Avances en Economía y Desarrollo: Teoría Económica, Finanzas Públicas y Medio Ambiente"
+  pages: "265–306"
+  publisher: "Editorial Universidad de Guadalajara"
+
+- id: capitulo-2026-2
+  type: chapter
+  lang: es
+  title: { es: "¿Existe integración financiera en América del Norte? Evidencia de causalidad mediante ventanas recursivas", en: "Is there financial integration in North America? Evidence from recursive window causality tests" }
+  authors: { es: "Anguiano Pita, J.E. y Ruiz Porras, A.", en: "Anguiano Pita, J.E. and Ruiz Porras, A." }
+  year: 2026
+  editors: { es: "A. Ruiz Porras, J.E. Anguiano Pita y N. García Vázquez (Eds.)", en: "A. Ruiz Porras, J.E. Anguiano Pita and N. García Vázquez (Eds.)" }
+  book: "Avances en Economía y Desarrollo: Macroeconomía, Economía Local y Desarrollo Social"
+  pages: "99–138"
+  publisher: "Editorial Universidad de Guadalajara"
+
+- id: capitulo-2026-3
+  type: chapter
+  lang: es
+  title: { es: "México en los estudios cuantitativos de la corrupción pública", en: "Mexico in quantitative studies of public corruption" }
+  authors: { es: "García Vázquez, N., Ruiz Porras, A. y Anguiano Pita, J.E.", en: "García Vázquez, N., Ruiz Porras, A. and Anguiano Pita, J.E." }
+  year: 2026
+  editors: { es: "N. García Vázquez, R. Arias de la Mora y A. Ruiz Porras (Coords.)", en: "N. García Vázquez, R. Arias de la Mora and A. Ruiz Porras (Eds.)" }
+  book: "Medir la corrupción"
+  pages: "181–212"
+  publisher: "El Colegio de Jalisco"
+  url: "https://coljal.mx/wp-content/uploads/2026/07/Medir-la-corrupcio%CC%81n_EISBN.pdf"
+
+- id: capitulo-2025-1
+  type: chapter
+  lang: es
+  title: { es: "Producción, empleo, actividad económica y pobreza en Jalisco: pronósticos y análisis para el período 2024–2030", en: "Output, employment, economic activity and poverty in Jalisco: forecasts and analysis for 2024–2030" }
+  authors: { es: "Anguiano Pita, J.E., García Vázquez, N. y Ruiz Porras, A.", en: "Anguiano Pita, J.E., García Vázquez, N. and Ruiz Porras, A." }
+  year: 2025
+  editors: { es: "R. Villanueva Lomelí y C.O. Avilés González (Eds.)", en: "R. Villanueva Lomelí and C.O. Avilés González (Eds.)" }
+  book: "Propuestas para el futuro de Jalisco 2024–2030"
+  pages: "138–163"
+  publisher: "Centro de Estudios Estratégicos para el Desarrollo (CEED), Universidad de Guadalajara"
+  url: "https://ceed.udg.mx/wp-content/uploads/2025/09/propuestas-para-el-futuro-de-jalisco-2024-2030_compressed.pdf"
+
+- id: capitulo-2024-1
+  type: chapter
+  lang: es
+  title: { es: "Pronósticos de largo plazo del desempeño económico de Zacatecas: referentes para una agenda de políticas públicas", en: "Long-run economic performance forecasts for Zacatecas: a framework for a public policy agenda" }
+  authors: { es: "Ruiz Porras, A. y Anguiano Pita, J.E.", en: "Ruiz Porras, A. and Anguiano Pita, J.E." }
+  year: 2024
+  editors: { es: "J.L. Barragán García, H.H. Pacheco García, E. Ochoa Rosas y A. Ruiz Porras (Eds.)", en: "J.L. Barragán García, H.H. Pacheco García, E. Ochoa Rosas and A. Ruiz Porras (Eds.)" }
+  book: "Políticas Públicas, Economía y Desarrollo desde un Enfoque Interdisciplinario"
+  pages: "10–39"
+  publisher: "Taberna Libraria Editores"
+  url: "https://www.researchgate.net/publication/403061488_Pronosticos_de_largo_plazo_del_desempeno_economico_de_Zacatecas_referentes_para_una_agenda_de_politicas_publicas"
+
+- id: capitulo-2024-2
+  type: chapter
+  lang: es
+  title: { es: "Desempeño económico 2023–2060: una propuesta metodológica", en: "Economic performance 2023–2060: a methodological proposal" }
+  authors: { es: "Ruiz Porras, A., García Vázquez, N. y Anguiano Pita, J.E.", en: "Ruiz Porras, A., García Vázquez, N. and Anguiano Pita, J.E." }
+  year: 2024
+  editors: "C.O. Avilés González (Coord.)"
+  book: "Jalisco a Futuro 2050: Jalisco Mañana"
+  pages: "541–580"
+  publisher: "Editorial Universidad de Guadalajara"
+  url: "https://www.researchgate.net/publication/397471847_Desempeno_economico_2023-2060_Una_propuesta_metodologica"
+
+- id: capitulo-2024-3
+  type: chapter
+  lang: es
+  title: { es: "Desempeño económico desigual tras la pandemia de COVID-19: las experiencias de Jalisco y el Estado de México", en: "Unequal economic performance after COVID-19: the experiences of Jalisco and the State of Mexico" }
+  authors: { es: "Anguiano Pita, J.E. y Ruiz Porras, A.", en: "Anguiano Pita, J.E. and Ruiz Porras, A." }
+  year: 2024
+  editors: { es: "P. Mejía-Reyes y C. Cadena-Inostroza (Coords.)", en: "P. Mejía-Reyes and C. Cadena-Inostroza (Coords.)" }
+  book: "Políticas Públicas y Efectos Socioeconómicos de la COVID-19 en el Estado de México"
+  pages: "219–248"
+  publisher: { es: "El Colegio Mexiquense, A.C. y Universidad Autónoma del Estado de México", en: "El Colegio Mexiquense, A.C. and Universidad Autónoma del Estado de México" }
+  url: "https://www.researchgate.net/publication/391279560_Desempeno_economico_desigual_tras_la_pandemia_de_la_COVID-19_las_experiencias_de_Jalisco_y_el_Estado_de_Mexico"
+
+- id: capitulo-2023-1
+  type: chapter
+  lang: es
+  title: { es: "La investigación econométrica mediante paneles de datos para México", en: "Panel data econometric research on Mexico" }
+  authors: { es: "Ruiz Porras, A. y Anguiano Pita, J.E.", en: "Ruiz Porras, A. and Anguiano Pita, J.E." }
+  year: 2023
+  editors: { es: "L. Plata Pérez y M. Rojas Romero (Eds.)", en: "L. Plata Pérez and M. Rojas Romero (Eds.)" }
+  book: "Economía matemática y econometría con aplicaciones al desarrollo de la economía mexicana"
+  pages: "151–180"
+  publisher: "Universidad Autónoma de San Luis Potosí"
+
+- id: capitulo-2023-2
+  type: chapter
+  lang: es
+  title: { es: "Una comparación entre el desarrollo económico nacional y el jalisciense", en: "A comparison between national and Jalisco's economic development" }
+  authors: { es: "Ruiz Porras, A., Anguiano Pita, J.E. y García Vázquez, N.", en: "Ruiz Porras, A., Anguiano Pita, J.E. and García Vázquez, N." }
+  year: 2023
+  editors: { es: "D. Gómez Álvarez-Pérez, C.I. Moreno Arellano y M.E. Jaramillo-Molina (Coords.)", en: "D. Gómez Álvarez-Pérez, C.I. Moreno Arellano and M.E. Jaramillo-Molina (Coords.)" }
+  book: "Jalisco a medio camino. Balance parcial 2018–2022"
+  volume: "Vol. I: Políticas públicas locales"
+  pages: "588–613"
+  publisher: "Universidad de Guadalajara"
+  url: "https://www.researchgate.net/publication/369771548_0050_COMPARACION_DESARROLLO_CAPITULO_2023"
+
+- id: capitulo-2021-1
+  type: chapter
+  lang: en
+  title: { es: "International Tourism Demand in Mexico: Structural Breaks and Public Policy Implications", en: "International Tourism Demand in Mexico: Structural Breaks and Public Policy Implications" }
+  authors: { es: "Cruz Barba, E. y Anguiano Pita, J.E.", en: "Cruz Barba, E. and Anguiano Pita, J.E." }
+  year: 2021
+  editors: "A. Ruiz Porras (Ed.)"
+  book: "Rebuilding the Economy: Economic Policies for Recovery and Development"
+  pages: "51–74"
+  publisher: "Universidad de Guadalajara"
+  url: "https://www.cucea.udg.mx/include/publicaciones/coorinv/pdf/Rebuilding%20the%20Economy.pdf"
+
+- id: capitulo-2021-2
+  type: chapter
+  lang: es
+  title: { es: "Desarrollo financiero, apertura comercial y crecimiento económico en América del Norte", en: "Financial development, trade openness and economic growth in North America" }
+  authors: { es: "Ruiz Porras, A. y Anguiano Pita, J.E.", en: "Ruiz Porras, A. and Anguiano Pita, J.E." }
+  year: 2021
+  editors: { es: "V.H. Gualajara Estrada y A. Ruiz Porras (Eds.)", en: "V.H. Gualajara Estrada and A. Ruiz Porras (Eds.)" }
+  book: "Avances en Economía Internacional, Finanzas y Desarrollo"
+  pages: "155–180"
+  publisher: "Universidad de Guadalajara"
+  url: "https://www.cucea.udg.mx/coordinacion-de-investigacion/publicaciones/libro/?id=335"
+
+- id: capitulo-2021-3
+  type: chapter
+  lang: es
+  title: { es: "Dinámicas, volatilidades e interdependencia entre los precios del petróleo crudo y la actividad económica en México", en: "Dynamics, volatilities and interdependence between crude oil prices and economic activity in Mexico" }
+  authors: { es: "Ruiz Porras, A. y Anguiano Pita, J.E.", en: "Ruiz Porras, A. and Anguiano Pita, J.E." }
+  year: 2021
+  editors: { es: "M.A. Tinoco Zermeño, V.H. Torres Preciado y F. Venegas Martínez (Eds.)", en: "M.A. Tinoco Zermeño, V.H. Torres Preciado and F. Venegas Martínez (Eds.)" }
+  book: "Los desafíos de la economía mexicana: energía, política energética y crecimiento económico"
+  pages: "57–90"
+  publisher: "Universidad de Colima"
+  url: "http://ww.ucol.mx/publicacionesenlinea/?docto=513"
+
+- id: capitulo-2021-4
+  type: chapter
+  lang: es
+  title: { es: "La integración de largo plazo de los mercados financieros de la región del TLCAN: un análisis de correlación dinámica", en: "Long-run integration of NAFTA financial markets: a dynamic correlation analysis" }
+  authors: { es: "Ruiz Porras, A. y Anguiano Pita, J.E.", en: "Ruiz Porras, A. and Anguiano Pita, J.E." }
+  year: 2021
+  editors: { es: "A. Díaz Bautista, E. Díaz González y J.E. Méndez Cota (Eds.)", en: "A. Díaz Bautista, E. Díaz González and J.E. Méndez Cota (Eds.)" }
+  book: "Balance económico de México y renegociación del Tratado de Libre Comercio"
+  volume: "Vol. 1"
+  pages: "71–88"
+  publisher: { es: "Editorial Colofón y El Colegio de la Frontera Norte", en: "Editorial Colofón and El Colegio de la Frontera Norte" }
+  url: "https://comunicacion-cientifica.com/libros/balance-economico-de-mexico-y-renegociacion-del-tratado-de-libre-comercio/"
+
+- id: capitulo-2020-1
+  type: chapter
+  lang: es
+  title: { es: "La economía mexicana en tiempos de la COVID-19", en: "The Mexican economy in times of COVID-19" }
+  authors: { es: "Ruiz Porras, A. y Anguiano Pita, J.E.", en: "Ruiz Porras, A. and Anguiano Pita, J.E." }
+  year: 2020
+  editors: "A. Ruiz Porras (Ed.)"
+  book: "Economía, Salud y Políticas Públicas"
+  volume: { es: "1.ª ed.", en: "1st ed." }
+  pages: "11–32"
+  publisher: "Universidad de Guadalajara"
+  url: "https://www.cucea.udg.mx/include/publicaciones/coorinv/pdf/EconomiaSaludyPoliticasPublicas.pdf"
+
+- id: capitulo-2017-1
+  type: chapter
+  lang: es
+  title: { es: "Cointegración, causalidad y cambio estructural en la región del TLCAN", en: "Cointegration, causality and structural change in the NAFTA region" }
+  authors: { es: "Ruiz Porras, A. y Anguiano Pita, J.E.", en: "Ruiz Porras, A. and Anguiano Pita, J.E." }
+  year: 2017
+  editors: { es: "M.A. Tinoco Zermeño, V.H. Torres Preciado y F. Venegas Martínez (Eds.)", en: "M.A. Tinoco Zermeño, V.H. Torres Preciado and F. Venegas Martínez (Eds.)" }
+  book: "Los desafíos de la economía mexicana: el sector externo I"
+  volume: { es: "1.ª ed.", en: "1st ed." }
+  pages: "137–166"
+  publisher: { es: "IPN, México", en: "IPN, Mexico" }
+  url: "http://yuss.me/revistas/Libros/book2017aFVMn018.pdf"
+
+- id: capitulo-2017-2
+  type: chapter
+  lang: es
+  title: { es: "Modelación GARCH multivariada de las variaciones de tasas de interés, tipos de cambio y precios: un estudio para México, Canadá y Estados Unidos", en: "Multivariate GARCH modeling of interest rate, exchange rate and price variations: a study for Mexico, Canada and the United States" }
+  authors: { es: "Ruiz Porras, A. y Anguiano Pita, J.E.", en: "Ruiz Porras, A. and Anguiano Pita, J.E." }
+  year: 2017
+  editors: { es: "C.E. Castillo Ramírez, F. Venegas Martínez y F. López Herrera (Eds.)", en: "C.E. Castillo Ramírez, F. Venegas Martínez and F. López Herrera (Eds.)" }
+  book: "Modelado de fenómenos económicos y financieros: una visión contemporánea"
+  pages: "331–357"
+  publisher: "Editorial Castdel"
+  url: "http://yuss.me/revistas/Libros/book2017aFVMn016.pdf"
+
+- id: proyecto-2027-1
+  type: wip
+  lang: en
+  title: { es: "Monetary policy shocks and regional economic heterogeneity in Mexico", en: "Monetary policy shocks and regional economic heterogeneity in Mexico" }
+  authors: "Anguiano Pita, J.E."
+  year: 2027
+
+- id: proyecto-2027-2
+  type: wip
+  lang: es
+  title: { es: "Análisis del desacoplamiento entre las emisiones de CO₂ y el crecimiento económico a nivel estatal en México", en: "Decoupling of CO₂ emissions and economic growth across Mexican states" }
+  authors: "Anguiano Pita, J.E."
+  year: 2027
+
+- id: proyecto-2027-3
+  type: wip
+  lang: es
+  title: { es: "¿El desacoplamiento entre el crecimiento económico y las emisiones de gases de efecto invernadero depende del enfoque contable? Evidencia de América del Norte", en: "Does the decoupling of economic growth and greenhouse gas emissions depend on the accounting approach? Evidence from North America" }
+  authors: "Anguiano Pita, J.E."
+  year: 2027
+
+- id: proyecto-2026-1
+  type: wip
+  lang: en
+  title: { es: "Currency connectedness and intraregional trade in North America: A frequency-domain analysis", en: "Currency connectedness and intraregional trade in North America: A frequency-domain analysis" }
+  authors: { es: "Anguiano Pita, J.E. y Ruiz Porras, A.", en: "Anguiano Pita, J.E. and Ruiz Porras, A." }
+  year: 2026
+  status: { es: "En revisión", en: "Under review" }

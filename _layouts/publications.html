@@ -1,0 +1,10 @@
+---
+layout: default
+---
+{%- assign l = page.lang -%}{%- assign ui = site.data.ui[l] -%}
+<div class="head band"><h1>{{ page.title }}</h1><p>{{ ui.lead.publications }}</p></div>
+<div class="band after" data-list>
+{% include filter.html hint=ui.search_pubs kinds=ui.types items=site.data.publications field='type' %}
+{% for t in ui.heads %}{% assign tt = t[0] %}{% assign list = site.data.publications | where: 'type', tt | sort: 'year' | reverse %}
+<section class="line" data-group><h2>{{ t[1] }}</h2><div>{% assign ys = list | map: 'year' | uniq %}{% for y in ys %}{% for x in site.data.publications %}{% if x.type == tt and x.year == y %}{% include pub.html x=x %}{% endif %}{% endfor %}{% endfor %}</div></section>{% endfor %}
+<p class="none" role="status" hidden>{{ ui.none }}</p></div>

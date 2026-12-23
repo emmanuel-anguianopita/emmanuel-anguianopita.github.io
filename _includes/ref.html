@@ -1,0 +1,4 @@
+{%- assign x = include.x -%}
+{%- if x.type == 'article' -%}<i>{{ x.journal | escape }}</i>, <i>{{ x.volume }}</i>{% if x.number != '' %}({{ x.number }}){% endif %}, {{ x.pages }}
+{%- elsif x.type == 'chapter' -%}{{ ui.in }} {{ x.editors[l] | default: x.editors | escape }}, <i>{{ x.book | escape }}</i>{% if x.pages %} ({% if x.volume %}{{ x.volume[l] | default: x.volume | escape }}, {% endif %}pp. {{ x.pages }}){% endif %}{% if x.publisher %}. {{ x.publisher[l] | default: x.publisher | escape }}{% endif %}
+{%- endif -%}

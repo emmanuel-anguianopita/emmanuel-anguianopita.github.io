@@ -1,0 +1,77 @@
+# Textos de la interfaz (menú, botones). Rara vez hay que tocarlos.
+es:
+  nav: { home: Inicio, research: Investigación, publications: Publicaciones, materials: Materiales, cv: CV }
+  other: English
+  skip: Ir al contenido
+  shelf_pubs: Artículos en revistas
+  shelf_mats: Materiales de mis cursos
+  about: Sobre mí
+  interests: Intereses
+  recent: Publicaciones recientes
+  all_pubs: Ver todas las publicaciones
+  mats: Cursos con materiales abiertos
+  see_mats: Ver los materiales
+  talks: Presentaciones recientes
+  all_talks: Ver todas en el CV
+  contact: Contacto
+  all: Todo
+  search: Buscar
+  search_pubs: Título, autoría, revista o año
+  none: Nada coincide con la búsqueda. Prueba con otra palabra o elige «Todo».
+  cite: Citar
+  copy: Copiar BibTeX
+  copied: Copiado
+  read: Leer
+  watch: Ver el video
+  in: En
+  original: Publicado en inglés
+  related: Publicaciones de esta línea
+  pdf: Descargar en PDF
+  syllabus: Programa del curso
+  session: Sesión
+  langs: { es: Materiales en español, en: Materiales en inglés }
+  types: { article: Artículos, chapter: Capítulos, wip: En desarrollo }
+  heads: { article: Artículos en revistas, chapter: Capítulos de libro, wip: Investigaciones en desarrollo }
+  kinds: { slides: Diapositivas, exercises: Ejercicios, reading: Lecturas, data: Datos, code: Código, guide: Guía }
+  lead:
+    research: Las preguntas en las que trabajo y lo que he publicado sobre cada una.
+    publications: Artículos, capítulos de libro e investigaciones en desarrollo, con enlace al texto y cita en BibTeX.
+    materials: Diapositivas, ejercicios, datos y código de mis cursos. Puedes usarlos y adaptarlos si citas la fuente (licencia CC BY 4.0).
+en:
+  nav: { home: Home, research: Research, publications: Publications, materials: Materials, cv: CV }
+  other: Español
+  skip: Skip to content
+  shelf_pubs: Journal articles
+  shelf_mats: Materials from my courses
+  about: About me
+  interests: Interests
+  recent: Recent publications
+  all_pubs: See all publications
+  mats: Courses with open materials
+  see_mats: See the materials
+  talks: Recent talks
+  all_talks: See all in the CV
+  contact: Contact
+  all: All
+  search: Search
+  search_pubs: Title, author, journal or year
+  none: Nothing matches this search. Try another word or choose “All”.
+  cite: Cite
+  copy: Copy BibTeX
+  copied: Copied
+  read: Read
+  watch: Watch the video
+  in: In
+  original: Published in Spanish as
+  related: Publications in this line
+  pdf: Download as PDF
+  syllabus: Course syllabus
+  session: Session
+  langs: { es: Materials in Spanish, en: Materials in English }
+  types: { article: Articles, chapter: Chapters, wip: In progress }
+  heads: { article: Journal articles, chapter: Book chapters, wip: Work in progress }
+  kinds: { slides: Slides, exercises: Exercises, reading: Readings, data: Data, code: Code, guide: Guide }
+  lead:
+    research: The questions I work on and what I have published on each.
+    publications: Journal articles, book chapters and work in progress, with links to the text and BibTeX citations.
+    materials: Slides, exercises, data and code from my courses. You may use and adapt them if you credit the source (CC BY 4.0 licence).

@@ -1,0 +1,5 @@
+<form class="filter" role="search" onsubmit="return false">
+<label>{{ ui.search }}<input type="search" data-q placeholder="{{ include.hint }}"></label>
+<div class="chips"><button type="button" data-k="" aria-pressed="true">{{ ui.all }}</button>
+{% for k in include.kinds %}{% assign kk = k[0] %}{% assign n = include.items | where: include.field, kk | size %}{% if n > 0 %}<button type="button" data-k="{{ k[0] }}" aria-pressed="false">{{ k[1] }}</button>
+{% endif %}{% endfor %}</div></form>
