@@ -95,7 +95,7 @@ details[open]{flex-basis:100%}pre{overflow-x:auto;background:var(--tint);padding
 article:target{background:var(--tint);box-shadow:0 0 0 12px var(--tint)}
 
 .foot{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:10px 40px}
-.foot p{margin-top:0}.mail{font:600 clamp(1.2rem,3vw,1.7rem) SiteSerif,Georgia,serif;overflow-wrap:anywhere}
+.foot p{margin-top:0}.mail{font:600 clamp(1.2rem,3vw,1.7rem) SiteSerif,Georgia,serif;overflow-wrap:anywhere}.mail svg{margin-right:10px;vertical-align:-.2em}
 .links{display:flex;flex-wrap:wrap;gap:4px 24px;max-width:none}.links svg{margin-right:8px}.links a{min-height:44px;display:inline-flex;align-items:center}.copy{grid-column:2;color:#c3d8de}
 
 @media(min-width:861px) and (max-width:1120px){.book:nth-child(n+10),.box:nth-child(3n){display:none}}

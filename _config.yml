@@ -1,5 +1,6 @@
 # Configuración técnica. Para cambiar tu contenido, edita los archivos de _data/.
-# No hace falta escribir aquí tu dominio: GitHub Pages lo pone solo.
+# url: la dirección que ven Google y otros buscadores. Cámbiala solo si cambias de dominio.
+url: https://emmanuelanguiano.com
 title: Javier Emmanuel Anguiano Pita
 theme: null
 plugins:
