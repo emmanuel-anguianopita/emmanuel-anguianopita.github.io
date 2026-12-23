@@ -17,7 +17,7 @@ layout: default
 <section class="band about">
 <h2>{{ ui.about }}</h2>
 {% if p.photo and p.photo != '' %}<img src="{{ '/assets/' | append: p.photo | relative_url }}" alt="{{ p.name | escape }}" width="640" height="600">{% endif %}
-<div><p class="big">{{ p.bio[l] | escape }}</p><p><b>{{ ui.interests }}:</b> {{ p.interests[l] | join: ', ' | downcase }}.</p></div>
+<div><p class="big">{{ p.bio[l] | escape }}</p><p><b>{{ ui.interests }}:</b> {{ p.interests[l] | escape }}.</p></div>
 </section>
 <section class="band tint">
 <h2>{{ ui.nav.research }}</h2>
