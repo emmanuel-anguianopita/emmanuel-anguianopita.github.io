@@ -18,7 +18,7 @@
 <body>
 <a class="skip" href="#main">{{ ui.skip }}</a>
 <header class="top band{% if page.key == 'home' %} wall{% endif %}">
-<a class="me" href="{% include href.html key='home' lang=l %}">{{ p.name | escape }}</a>
+<a class="me" href="{% include href.html key='home' lang=l %}"{% if page.key == 'home' %} aria-current="page"{% endif %}>{% if page.key == 'home' %}{{ ui.nav.home }}{% else %}{{ p.name | escape }}{% endif %}</a>
 <nav aria-label="{% if l == 'es' %}Principal{% else %}Main{% endif %}">
 {% for k in ui.nav %}{% assign nk = k[0] %}{% unless nk == 'home' %}<a href="{% include href.html key=nk lang=l %}"{% if page.key == nk %} aria-current="page"{% endif %}>{{ k[1] }}</a>
 {% endunless %}{% endfor %}</nav>
