@@ -1,7 +1,7 @@
 # Una entrada por publicación. El orden no importa: el sitio las agrupa por tipo y año.
 # type: article | chapter | wip (en desarrollo)
 # title lleva el título en español y en inglés; lang dice en qué idioma se publicó.
-# spine es el texto corto del lomo en el estante de la portada (solo artículos).
+# spine es el texto corto del lomo en el estante de la portada (artículos y capítulos).
 # featured: true la muestra también en la portada.
 
 - id: articulo-2026-1
@@ -167,6 +167,7 @@
   type: chapter
   lang: en
   title: { es: "Long-Term Financial Integration in North America: A Rolling-Window Spearman Correlation Analysis", en: "Long-Term Financial Integration in North America: A Rolling-Window Spearman Correlation Analysis" }
+  spine: { es: "Integración de largo plazo", en: "Long-term integration" }
   authors: { es: "Anguiano Pita, J.E. y Ruiz Porras, A.", en: "Anguiano Pita, J.E. and Ruiz Porras, A." }
   year: 2027
   editors: { es: "A. Ruiz Porras y A.I. Castañeda Sabido (Eds.)", en: "A. Ruiz Porras and A.I. Castañeda Sabido (Eds.)" }
@@ -177,6 +178,7 @@
   type: chapter
   lang: es
   title: { es: "Determinantes de las emisiones de CO₂ en México", en: "Determinants of CO₂ emissions in Mexico" }
+  spine: { es: "CO₂ en México", en: "CO₂ in Mexico" }
   authors: "Anguiano Pita, J.E."
   year: 2026
   editors: { es: "A. Ruiz Porras y J.E. Anguiano Pita (Eds.)", en: "A. Ruiz Porras and J.E. Anguiano Pita (Eds.)" }
@@ -188,6 +190,7 @@
   type: chapter
   lang: es
   title: { es: "¿Existe integración financiera en América del Norte? Evidencia de causalidad mediante ventanas recursivas", en: "Is there financial integration in North America? Evidence from recursive window causality tests" }
+  spine: { es: "Causalidad financiera", en: "Financial causality" }
   authors: { es: "Anguiano Pita, J.E. y Ruiz Porras, A.", en: "Anguiano Pita, J.E. and Ruiz Porras, A." }
   year: 2026
   editors: { es: "A. Ruiz Porras, J.E. Anguiano Pita y N. García Vázquez (Eds.)", en: "A. Ruiz Porras, J.E. Anguiano Pita and N. García Vázquez (Eds.)" }
@@ -199,6 +202,7 @@
   type: chapter
   lang: es
   title: { es: "México en los estudios cuantitativos de la corrupción pública", en: "Mexico in quantitative studies of public corruption" }
+  spine: { es: "Corrupción pública", en: "Public corruption" }
   authors: { es: "García Vázquez, N., Ruiz Porras, A. y Anguiano Pita, J.E.", en: "García Vázquez, N., Ruiz Porras, A. and Anguiano Pita, J.E." }
   year: 2026
   editors: { es: "N. García Vázquez, R. Arias de la Mora y A. Ruiz Porras (Coords.)", en: "N. García Vázquez, R. Arias de la Mora and A. Ruiz Porras (Eds.)" }
@@ -211,6 +215,7 @@
   type: chapter
   lang: es
   title: { es: "Producción, empleo, actividad económica y pobreza en Jalisco: pronósticos y análisis para el período 2024–2030", en: "Output, employment, economic activity and poverty in Jalisco: forecasts and analysis for 2024–2030" }
+  spine: { es: "Jalisco 2024–2030", en: "Jalisco 2024–2030" }
   authors: { es: "Anguiano Pita, J.E., García Vázquez, N. y Ruiz Porras, A.", en: "Anguiano Pita, J.E., García Vázquez, N. and Ruiz Porras, A." }
   year: 2025
   editors: { es: "R. Villanueva Lomelí y C.O. Avilés González (Eds.)", en: "R. Villanueva Lomelí and C.O. Avilés González (Eds.)" }
@@ -223,6 +228,7 @@
   type: chapter
   lang: es
   title: { es: "Pronósticos de largo plazo del desempeño económico de Zacatecas: referentes para una agenda de políticas públicas", en: "Long-run economic performance forecasts for Zacatecas: a framework for a public policy agenda" }
+  spine: { es: "Pronósticos: Zacatecas", en: "Zacatecas forecasts" }
   authors: { es: "Ruiz Porras, A. y Anguiano Pita, J.E.", en: "Ruiz Porras, A. and Anguiano Pita, J.E." }
   year: 2024
   editors: { es: "J.L. Barragán García, H.H. Pacheco García, E. Ochoa Rosas y A. Ruiz Porras (Eds.)", en: "J.L. Barragán García, H.H. Pacheco García, E. Ochoa Rosas and A. Ruiz Porras (Eds.)" }
@@ -235,6 +241,7 @@
   type: chapter
   lang: es
   title: { es: "Desempeño económico 2023–2060: una propuesta metodológica", en: "Economic performance 2023–2060: a methodological proposal" }
+  spine: { es: "Desempeño 2023–\u20602060", en: "Performance 2023–\u20602060" }
   authors: { es: "Ruiz Porras, A., García Vázquez, N. y Anguiano Pita, J.E.", en: "Ruiz Porras, A., García Vázquez, N. and Anguiano Pita, J.E." }
   year: 2024
   editors: "C.O. Avilés González (Coord.)"
@@ -247,6 +254,7 @@
   type: chapter
   lang: es
   title: { es: "Desempeño económico desigual tras la pandemia de COVID-19: las experiencias de Jalisco y el Estado de México", en: "Unequal economic performance after COVID-19: the experiences of Jalisco and the State of Mexico" }
+  spine: { es: "Jalisco y Edomex", en: "Jalisco and Edomex" }
   authors: { es: "Anguiano Pita, J.E. y Ruiz Porras, A.", en: "Anguiano Pita, J.E. and Ruiz Porras, A." }
   year: 2024
   editors: { es: "P. Mejía-Reyes y C. Cadena-Inostroza (Coords.)", en: "P. Mejía-Reyes and C. Cadena-Inostroza (Coords.)" }
@@ -259,6 +267,7 @@
   type: chapter
   lang: es
   title: { es: "La investigación econométrica mediante paneles de datos para México", en: "Panel data econometric research on Mexico" }
+  spine: { es: "Paneles de datos", en: "Panel data" }
   authors: { es: "Ruiz Porras, A. y Anguiano Pita, J.E.", en: "Ruiz Porras, A. and Anguiano Pita, J.E." }
   year: 2023
   editors: { es: "L. Plata Pérez y M. Rojas Romero (Eds.)", en: "L. Plata Pérez and M. Rojas Romero (Eds.)" }
@@ -270,6 +279,7 @@
   type: chapter
   lang: es
   title: { es: "Una comparación entre el desarrollo económico nacional y el jalisciense", en: "A comparison between national and Jalisco's economic development" }
+  spine: { es: "México y Jalisco", en: "Mexico and Jalisco" }
   authors: { es: "Ruiz Porras, A., Anguiano Pita, J.E. y García Vázquez, N.", en: "Ruiz Porras, A., Anguiano Pita, J.E. and García Vázquez, N." }
   year: 2023
   editors: { es: "D. Gómez Álvarez-Pérez, C.I. Moreno Arellano y M.E. Jaramillo-Molina (Coords.)", en: "D. Gómez Álvarez-Pérez, C.I. Moreno Arellano and M.E. Jaramillo-Molina (Coords.)" }
@@ -283,6 +293,7 @@
   type: chapter
   lang: en
   title: { es: "International Tourism Demand in Mexico: Structural Breaks and Public Policy Implications", en: "International Tourism Demand in Mexico: Structural Breaks and Public Policy Implications" }
+  spine: { es: "Demanda turística", en: "Tourism demand" }
   authors: { es: "Cruz Barba, E. y Anguiano Pita, J.E.", en: "Cruz Barba, E. and Anguiano Pita, J.E." }
   year: 2021
   editors: "A. Ruiz Porras (Ed.)"
@@ -295,6 +306,7 @@
   type: chapter
   lang: es
   title: { es: "Desarrollo financiero, apertura comercial y crecimiento económico en América del Norte", en: "Financial development, trade openness and economic growth in North America" }
+  spine: { es: "Apertura comercial", en: "Trade openness" }
   authors: { es: "Ruiz Porras, A. y Anguiano Pita, J.E.", en: "Ruiz Porras, A. and Anguiano Pita, J.E." }
   year: 2021
   editors: { es: "V.H. Gualajara Estrada y A. Ruiz Porras (Eds.)", en: "V.H. Gualajara Estrada and A. Ruiz Porras (Eds.)" }
@@ -307,6 +319,7 @@
   type: chapter
   lang: es
   title: { es: "Dinámicas, volatilidades e interdependencia entre los precios del petróleo crudo y la actividad económica en México", en: "Dynamics, volatilities and interdependence between crude oil prices and economic activity in Mexico" }
+  spine: { es: "Petróleo crudo", en: "Crude oil" }
   authors: { es: "Ruiz Porras, A. y Anguiano Pita, J.E.", en: "Ruiz Porras, A. and Anguiano Pita, J.E." }
   year: 2021
   editors: { es: "M.A. Tinoco Zermeño, V.H. Torres Preciado y F. Venegas Martínez (Eds.)", en: "M.A. Tinoco Zermeño, V.H. Torres Preciado and F. Venegas Martínez (Eds.)" }
@@ -319,6 +332,7 @@
   type: chapter
   lang: es
   title: { es: "La integración de largo plazo de los mercados financieros de la región del TLCAN: un análisis de correlación dinámica", en: "Long-run integration of NAFTA financial markets: a dynamic correlation analysis" }
+  spine: { es: "Correlación dinámica", en: "Dynamic correlation" }
   authors: { es: "Ruiz Porras, A. y Anguiano Pita, J.E.", en: "Ruiz Porras, A. and Anguiano Pita, J.E." }
   year: 2021
   editors: { es: "A. Díaz Bautista, E. Díaz González y J.E. Méndez Cota (Eds.)", en: "A. Díaz Bautista, E. Díaz González and J.E. Méndez Cota (Eds.)" }
@@ -332,6 +346,7 @@
   type: chapter
   lang: es
   title: { es: "La economía mexicana en tiempos de la COVID-19", en: "The Mexican economy in times of COVID-19" }
+  spine: { es: "Economía y COVID-19", en: "Economy and COVID-19" }
   authors: { es: "Ruiz Porras, A. y Anguiano Pita, J.E.", en: "Ruiz Porras, A. and Anguiano Pita, J.E." }
   year: 2020
   editors: "A. Ruiz Porras (Ed.)"
@@ -345,6 +360,7 @@
   type: chapter
   lang: es
   title: { es: "Cointegración, causalidad y cambio estructural en la región del TLCAN", en: "Cointegration, causality and structural change in the NAFTA region" }
+  spine: { es: "Cointegración", en: "Cointegration" }
   authors: { es: "Ruiz Porras, A. y Anguiano Pita, J.E.", en: "Ruiz Porras, A. and Anguiano Pita, J.E." }
   year: 2017
   editors: { es: "M.A. Tinoco Zermeño, V.H. Torres Preciado y F. Venegas Martínez (Eds.)", en: "M.A. Tinoco Zermeño, V.H. Torres Preciado and F. Venegas Martínez (Eds.)" }
@@ -358,6 +374,7 @@
   type: chapter
   lang: es
   title: { es: "Modelación GARCH multivariada de las variaciones de tasas de interés, tipos de cambio y precios: un estudio para México, Canadá y Estados Unidos", en: "Multivariate GARCH modeling of interest rate, exchange rate and price variations: a study for Mexico, Canada and the United States" }
+  spine: { es: "Modelos GARCH", en: "GARCH models" }
   authors: { es: "Ruiz Porras, A. y Anguiano Pita, J.E.", en: "Ruiz Porras, A. and Anguiano Pita, J.E." }
   year: 2017
   editors: { es: "C.E. Castillo Ramírez, F. Venegas Martínez y F. López Herrera (Eds.)", en: "C.E. Castillo Ramírez, F. Venegas Martínez and F. López Herrera (Eds.)" }

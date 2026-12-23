@@ -8,10 +8,9 @@ layout: default
 <p class="role">{{ p.role[l] | escape }}<br>{{ p.affiliation[l] | escape }}</p>
 <p>{{ p.intro[l] | escape }}</p></div>
 <div class="case">
-{% assign arts = pubs | where: 'type', 'article' -%}
-<div class="shelf">{% for x in arts limit:12 %}<a class="book c{% cycle 'c':'1','2','3','4','5','2','1','5','3','4' %} h{% cycle 'a':'1','4','2','5','3','2','4' %}" href="{% include href.html key='publications' lang=l %}#{{ x.id }}" title="{{ x.title[l] | escape }}"><span>{{ x.spine[l] | default: x.title[l] | escape }}</span><small>{{ x.year }}</small></a>{% endfor %}</div>
-<a class="plank" href="{% include href.html key='publications' lang=l %}"><span>{{ ui.shelf_pubs }}</span></a>
-<div class="shelf">{% for c in site.data.materials %}{% assign ci = forloop.index %}{% for s in c.sessions %}{% if s.spine %}<a class="box c{% if ci == 1 %}1{% else %}5{% endif %}" href="{% include href.html key='materials' lang=l %}#{{ c.id }}"><span>{{ s.spine[l] | escape }}</span></a>{% endif %}{% endfor %}{% endfor %}</div>
+{% include shelf.html type='article' label=ui.shelf_pubs %}
+{% include shelf.html type='chapter' label=ui.shelf_chaps %}
+<div class="shelf low">{% for c in site.data.materials %}{% assign ci = forloop.index %}{% for s in c.sessions %}{% if s.spine %}<a class="box c{% if ci == 1 %}1{% else %}5{% endif %}" href="{% include href.html key='materials' lang=l %}#{{ c.id }}"><span>{{ s.spine[l] | escape }}</span></a>{% endif %}{% endfor %}{% endfor %}</div>
 <a class="plank" href="{% include href.html key='materials' lang=l %}"><span>{{ ui.shelf_mats }}</span></a>
 </div>
 </section>

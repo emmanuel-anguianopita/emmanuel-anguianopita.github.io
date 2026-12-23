@@ -34,20 +34,21 @@ img{max-width:100%}[hidden]{display:none!important}
 /* Portada: el estante se dibuja con tus publicaciones y materiales */
 .hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:center;padding-block:clamp(20px,3vw,40px) clamp(40px,5vw,72px)}
 .hero p{font-size:1.1rem;max-width:44ch}.hero .role{color:var(--butter);margin:.6em 0 1em}
-.shelf{display:flex;align-items:flex-end;gap:5px;height:236px;padding:0 18px;overflow:hidden}
-.plank+.shelf{height:184px;gap:10px;margin-top:20px}
+.shelf{display:flex;align-items:flex-end;gap:5px;height:200px;padding:0 18px;overflow:hidden}
+.plank+.shelf{margin-top:16px}.shelf.low{height:142px;gap:10px}
 .shelf a{text-decoration:none;position:relative;transition:transform .2s;display:flex;color:#14242a;
 background-image:linear-gradient(90deg,#fff5 0 8%,#fff0 22% 70%,#0003);box-shadow:4px 0 0 #0002}
 .shelf a:hover,.shelf a:focus-visible{transform:translateY(-9px)}
-.book{flex:1 1 0;max-width:62px;min-width:38px;writing-mode:vertical-rl;align-items:center;justify-content:space-between;padding:16px 0 12px;border-radius:3px 3px 0 0}
-.book::before{content:"";position:absolute;inset:7px 0 auto;height:3px;background:#0003}
-.book span{font:600 14px/1.15 SiteSerif,Georgia,serif;overflow:hidden;max-height:calc(100% - 42px);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
-.book small{writing-mode:horizontal-tb;font-size:13px;font-weight:600}
-.h1{height:200px}.h2{height:178px}.h3{height:212px}.h4{height:188px}.h5{height:206px}
+/* El texto vertical va solo en el span y sin line-clamp: Safari lo pone horizontal si se combinan */
+.book{flex:1 1 0;max-width:62px;min-width:38px;flex-direction:column;align-items:center;justify-content:space-between;padding:16px 0 9px;border-radius:3px 3px 0 0}
+.book::before{content:"";position:absolute;left:0;right:0;top:7px;height:3px;background:#0003}
+.book span{display:block;flex:none;-webkit-writing-mode:vertical-rl;writing-mode:vertical-rl;font:600 13.5px/1.12 SiteSerif,Georgia,serif;height:132px;max-width:100%}
+.book small{font-size:13px;line-height:1;font-weight:600}
+.h1{height:178px}.h2{height:172px}.h3{height:188px}.h4{height:174px}.h5{height:184px}
 .c1{background-color:var(--coral)}.c2{background-color:var(--paper)}.c3{background-color:var(--butter)}.c4{background-color:var(--claret)}.c5{background-color:var(--sky)}
 .shelf .c4{color:#fff}
-.box{flex:1 1 0;max-width:122px;height:148px;flex-direction:column;justify-content:space-between;padding:10px 7px 9px;border-radius:3px 3px 0 0}
-.box:nth-child(even){height:132px}
+.box{flex:1 1 0;max-width:122px;height:124px;flex-direction:column;justify-content:space-between;padding:10px 7px 9px;border-radius:3px 3px 0 0}
+.box:nth-child(even){height:112px}
 .box span{background:var(--paper);font:600 13px/1.2 SiteSerif,Georgia,serif;padding:6px;overflow:hidden}
 .box::after{content:'';width:18px;height:18px;border-radius:50%;background:var(--wall);opacity:.75;align-self:center;margin-bottom:8px}
 .plank{display:block;background:linear-gradient(#cfa274 0 5px,var(--wood) 5px);box-shadow:0 10px 0 -2px #0003;padding:8px 18px 5px;text-decoration:none}
@@ -94,10 +95,11 @@ article:target{background:var(--tint);box-shadow:0 0 0 12px var(--tint)}
 .foot p{margin-top:0}.mail{font:600 clamp(1.2rem,3vw,1.7rem) SiteSerif,Georgia,serif;overflow-wrap:anywhere}
 .links{display:flex;flex-wrap:wrap;gap:4px 24px;max-width:none}.links svg{margin-right:8px}.links a{min-height:44px;display:inline-flex;align-items:center}.copy{grid-column:2;color:#c3d8de}
 
+@media(min-width:861px) and (max-width:1120px){.book:nth-child(n+10),.box:nth-child(3n){display:none}}
 @media(max-width:860px){.hero,.split{grid-template-columns:minmax(0,1fr)}
 .about,.line,.foot{grid-template-columns:minmax(0,1fr)}.copy{grid-column:1}.about img{max-width:200px}}
 @media(max-width:600px){.top{gap:0 16px}.top .lang{margin-left:auto}.top nav{order:3;width:100%;margin:0;justify-content:space-between;gap:0 12px}
-.shelf{padding:0 8px;gap:4px}.plank+.shelf{gap:6px}.book:nth-child(n+7),.box:nth-child(n+4){display:none}
+.shelf{padding:0 8px;gap:4px}.shelf.low{gap:6px}.book:nth-child(n+7),.box:nth-child(n+4){display:none}
 .cv dl{grid-template-columns:minmax(0,1fr);gap:0}.cv dd{margin-bottom:14px}}
 @media(prefers-reduced-motion:reduce){.shelf a{transition:none}}
 @media print{:root{color-scheme:light}.top,.foot,.sample,.btn,.skip{display:none!important}body{font-size:11pt}.band{padding:0}.head{background:none;margin-bottom:12pt}

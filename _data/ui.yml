@@ -4,6 +4,7 @@ es:
   other: English
   skip: Ir al contenido
   shelf_pubs: Artículos en revistas
+  shelf_chaps: Capítulos de libro
   shelf_mats: Materiales de mis cursos
   about: Sobre mí
   interests: Intereses
@@ -42,6 +43,7 @@ en:
   other: Español
   skip: Skip to content
   shelf_pubs: Journal articles
+  shelf_chaps: Book chapters
   shelf_mats: Materials from my courses
   about: About me
   interests: Interests
