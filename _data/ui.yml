@@ -1,6 +1,6 @@
 # Textos de la interfaz (menú, botones). Rara vez hay que tocarlos.
 es:
-  nav: { home: Inicio, research: Líneas de investigación, publications: Publicaciones, materials: Materiales, cv: CV }
+  nav: { home: Inicio, research: Líneas de investigación, publications: Publicaciones, materials: Materiales, r: "R!", cv: CV }
   other: English
   skip: Ir al contenido
   shelf_pubs: Artículos en revistas
@@ -22,6 +22,8 @@ es:
   cite: Citar
   copy: Copiar BibTeX
   copied: Copiado
+  version: Versión
+  use: Cómo usarla
   read: Leer
   watch: Ver el video
   in: En
@@ -38,8 +40,9 @@ es:
     research: Las preguntas en las que trabajo y lo que he publicado sobre cada una.
     publications: Artículos, capítulos de libro e investigaciones en desarrollo, con enlace al texto y cita en BibTeX.
     materials: Diapositivas, ejercicios, datos y código de mis cursos. Puedes usarlos y adaptarlos si citas la fuente (licencia CC BY 4.0).
+    r: Funciones que escribí en R para el análisis de series de tiempo, con código, documentación y cita.
 en:
-  nav: { home: Home, research: Research, publications: Publications, materials: Materials, cv: CV }
+  nav: { home: Home, research: Research, publications: Publications, materials: Materials, r: "R!", cv: CV }
   other: Español
   skip: Skip to content
   shelf_pubs: Journal articles
@@ -61,6 +64,8 @@ en:
   cite: Cite
   copy: Copy BibTeX
   copied: Copied
+  version: Version
+  use: How to use it
   read: Read
   watch: Watch the video
   in: In
@@ -77,3 +82,4 @@ en:
     research: The questions I work on and what I have published on each.
     publications: Journal articles, book chapters and work in progress, with links to the text and BibTeX citations.
     materials: Slides, exercises, data and code from my courses. You may use and adapt them if you credit the source (CC BY 4.0 licence).
+    r: Functions I wrote in R for time series analysis, with code, documentation and citation.

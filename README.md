@@ -13,6 +13,7 @@ Todo está en `_data/`. Cada archivo explica al principio cómo se llena.
 | Líneas de investigación | `research.yml` |
 | Presentaciones | `talks.yml` |
 | Cursos y materiales | `materials.yml` |
+| Funciones de R (sección R!) | `r.yml` |
 | Resto del CV | `cv.yml` |
 
 Los PDF del CV están en `files/`: súbelos con el mismo nombre para reemplazarlos.

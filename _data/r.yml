@@ -1,0 +1,49 @@
+# Funciones de R de la sección R!
+# items: enlaces de cada función. label tiene el texto en los dos idiomas.
+# url acepta una ruta del sitio (/docs/...) o una dirección completa (https://...).
+
+- id: tvgc
+  name: tvgc()
+  version: 1.1.1
+  title: { es: "Causalidad de Granger variable en el tiempo", en: "Time-varying Granger causality" }
+  text: { es: "Prueba si una o más variables causan en el sentido de Granger a otra y si esa relación cambia con el tiempo. Implementa la prueba de Shi, Hurn y Phillips (2020) con un VAR aumentado en rezagos, por lo que sirve con series estacionarias, integradas o cointegradas. Calcula los valores críticos por bootstrap.", en: "Tests whether one or more variables Granger-cause another and whether that relationship changes over time. It implements the test of Shi, Hurn, and Phillips (2020) with a lag-augmented VAR, so it works with stationary, integrated, or cointegrated series. Critical values are bootstrapped." }
+  needs: { es: "Requiere R. Para las gráficas, también ggplot2.", en: "Requires R. Plots also need ggplot2." }
+  code: |
+    source("https://raw.githubusercontent.com/emmanuel-anguianopita/Time-Varying-Granger-Causality_R/main/tvgc.R")
+
+    # x: matriz numérica; la primera columna es la variable dependiente
+    res <- tvgc(x, p = 2, d = 1, window = 72, sizecontrol = 12)
+    summary(res)
+    tvgc_plot(res, pct = 95)
+  code_en: |
+    source("https://raw.githubusercontent.com/emmanuel-anguianopita/Time-Varying-Granger-Causality_R/main/tvgc.R")
+
+    # x: numeric matrix; the first column is the dependent variable
+    res <- tvgc(x, p = 2, d = 1, window = 72, sizecontrol = 12)
+    summary(res)
+    tvgc_plot(res, pct = 95)
+  items:
+    - { kind: slides, label: { es: "Viñeta (en inglés)", en: "Vignette" }, url: "/docs/R/tvgc-vignette.html" }
+    - { kind: code, label: { es: "Código en GitHub", en: "Code on GitHub" }, url: "https://github.com/emmanuel-anguianopita/Time-Varying-Granger-Causality_R" }
+    - { kind: doi, label: { es: "Zenodo", en: "Zenodo" }, url: "https://doi.org/10.5281/zenodo.20517146" }
+  cite: { key: anguiano_tvgc, title: "tvgc: Time-Varying Granger Causality Test in R", doi: 10.5281/zenodo.20517146, year: 2026 }
+
+- id: toda-yamamoto
+  name: toda.yamamoto()
+  version: 1.1.0
+  title: { es: "Causalidad de Toda y Yamamoto", en: "Toda–Yamamoto causality" }
+  text: { es: "Aplica la prueba de no causalidad de Granger de Toda y Yamamoto (1995) a un VAR en niveles estimado con el paquete vars. Prueba cada par de variables con un estadístico de Wald modificado, sin necesidad de probar antes la cointegración.", en: "Applies the Toda and Yamamoto (1995) Granger non-causality test to a VAR in levels estimated with the vars package. It tests every pair of variables with a modified Wald statistic, with no need to test for cointegration first." }
+  needs: { es: "Requiere R y los paquetes vars y aod.", en: "Requires R and the vars and aod packages." }
+  code: |
+    install.packages(c("vars", "aod"))
+    source("https://raw.githubusercontent.com/emmanuel-anguianopita/Toda_yamamoto_causality_test_R/main/toda.yamamoto.R")
+
+    library(vars)
+    data(Canada)
+    fit <- VAR(Canada, p = 3, type = "const")
+    toda.yamamoto(fit, d.max = 1)
+  items:
+    - { kind: slides, label: { es: "Informe técnico con ejemplos (PDF)", en: "Technical report with examples (PDF, in Spanish)" }, url: "/docs/R/toda-yamamoto-informe-tecnico.pdf" }
+    - { kind: code, label: { es: "Código en GitHub", en: "Code on GitHub" }, url: "https://github.com/emmanuel-anguianopita/Toda_yamamoto_causality_test_R" }
+    - { kind: doi, label: { es: "Zenodo", en: "Zenodo" }, url: "https://doi.org/10.5281/zenodo.20517153" }
+  cite: { key: anguiano_toda_yamamoto, title: "toda.yamamoto: Toda-Yamamoto (1995) Granger non-causality test in R", doi: 10.5281/zenodo.20517153, year: 2026 }

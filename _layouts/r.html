@@ -1,0 +1,22 @@
+---
+layout: default
+---
+{%- assign l = page.lang -%}{%- assign ui = site.data.ui[l] -%}{%- assign lb = '{' -%}{%- assign rb = '}' -%}
+<div class="head band"><h1>{{ page.title }}</h1><p>{{ ui.lead.r }}</p></div>
+<div class="band after">{% for x in site.data.r %}
+<section class="line fn" id="{{ x.id }}"><div><h2><code>{{ x.name | escape }}</code></h2><p class="meta">{{ ui.version }} {{ x.version }}</p></div>
+<div><h3>{{ x.title[l] | escape }}</h3><p class="big">{{ x.text[l] | escape }}</p>
+<p class="files">{% for i in x.items %}<a class="k-{{ i.kind }}" href="{% if i.url contains '://' %}{{ i.url | escape }}{% else %}{{ i.url | relative_url }}{% endif %}">{{ i.label[l] | escape }}<span class="vh">: {{ x.name | escape }}</span></a> {% endfor %}</p>
+<h3>{{ ui.use }}</h3><p class="meta">{{ x.needs[l] | escape }}</p>
+<pre tabindex="0">{% if l == 'en' and x.code_en %}{{ x.code_en | strip | escape }}{% else %}{{ x.code | strip | escape }}{% endif %}</pre>
+<div class="acts"><details><summary>{{ ui.cite }}</summary>
+<pre>@software{{ lb }}{{ x.cite.key }},
+  title = {{ lb }}{{ x.cite.title | escape }}{{ rb }},
+  author = {{ lb }}Anguiano Pita, Javier Emmanuel{{ rb }},
+  version = {{ lb }}{{ x.version }}{{ rb }},
+  publisher = {{ lb }}Zenodo{{ rb }},
+  doi = {{ lb }}{{ x.cite.doi }}{{ rb }},
+  year = {{ lb }}{{ x.cite.year }}{{ rb }}
+}</pre>
+<button type="button" data-copy="{{ ui.copied }}">{{ ui.copy }}</button></details></div>
+</div></section>{% endfor %}</div>

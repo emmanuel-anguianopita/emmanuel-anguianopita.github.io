@@ -27,7 +27,7 @@ img{max-width:100%}[hidden]{display:none!important}
 
 .top{display:flex;flex-wrap:wrap;align-items:center;gap:0 28px;padding-block:14px}
 .top a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
-.top .me{font:600 1.2rem SiteSerif,Georgia,serif;color:inherit}
+.top .me{font:600 1.2rem SiteSerif,Georgia,serif;color:inherit}.top .me svg{margin-right:9px;vertical-align:-.15em}
 .top nav{display:flex;flex-wrap:wrap;gap:0 22px;margin-left:auto}
 .top nav a{color:inherit;border-bottom:3px solid transparent;border-top:3px solid transparent}
 .top nav a:hover{border-bottom-color:currentColor}.top nav [aria-current]{border-bottom-color:var(--coral)}
@@ -94,6 +94,7 @@ details[open]{flex-basis:100%}pre{overflow-x:auto;background:var(--tint);padding
 .cv dl{margin:0;display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px 24px}.cv dt{color:var(--soft)}.cv dd{margin:0}
 article:target{background:var(--tint);box-shadow:0 0 0 12px var(--tint)}
 
+.fn h2{overflow-wrap:anywhere}.fn h2 code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.8em}.fn .files{margin:16px 0 26px}
 .foot{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:10px 40px}
 .foot p{margin-top:0}.mail{font:600 clamp(1.2rem,3vw,1.7rem) SiteSerif,Georgia,serif;overflow-wrap:anywhere}.mail svg{margin-right:10px;vertical-align:-.2em}
 .links{display:flex;flex-wrap:wrap;gap:4px 24px;max-width:none}.links svg{margin-right:8px}.links a{min-height:44px;display:inline-flex;align-items:center}.copy{grid-column:2;color:#c3d8de}
