@@ -27,7 +27,7 @@ img{max-width:100%}[hidden]{display:none!important}
 
 .top{display:flex;flex-wrap:wrap;align-items:center;gap:0 28px;padding-block:14px}
 .top a{text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
-.top .me{font:600 1.2rem SiteSerif,Georgia,serif;color:inherit}
+.top .me{font:600 1.2rem SiteSerif,Georgia,serif;color:inherit}.top .me svg{margin-right:9px;vertical-align:-.15em}
 .top nav{display:flex;flex-wrap:wrap;gap:0 22px;margin-left:auto}
 .top nav a{color:inherit;border-bottom:3px solid transparent;border-top:3px solid transparent}
 .top nav a:hover{border-bottom-color:currentColor}.top nav [aria-current]{border-bottom-color:var(--coral)}
