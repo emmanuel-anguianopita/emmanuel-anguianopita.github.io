@@ -26,10 +26,10 @@ cv_pdf:
   es: CV_Javier_Emmanuel_Anguiano_Pita_ES.pdf
   en: CV_Javier_Emmanuel_Anguiano_Pita_EN.pdf
 
-# icon: orcid | googlescholar | github | x | (vacío)
+# icon: orcid | googlescholar | github | linkedin | x | (vacío)
 links:
   - { label: ORCID, icon: orcid, url: "https://orcid.org/0000-0002-3902-534X" }
   - { label: Google Scholar, icon: googlescholar, url: "https://scholar.google.com/citations?user=VnF9P6cAAAAJ" }
   - { label: GitHub, icon: github, url: "https://github.com/eanguianopita" }
-  - { label: LinkedIn, url: "https://www.linkedin.com/in/anguianopita/" }
+  - { label: LinkedIn, icon: linkedin, url: "https://www.linkedin.com/in/anguianopita/" }
   - { label: X, icon: x, url: "https://x.com/eanguiano92" }

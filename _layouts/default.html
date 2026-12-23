@@ -30,7 +30,7 @@
 <footer class="foot wall band" id="contact">
 <h2>{{ ui.contact }}</h2>
 <div>
-<p><a class="mail" href="mailto:{{ p.email }}">{{ p.email }}</a></p>
+<p><a class="mail" href="mailto:{{ p.email }}">{% include icon-email.svg %}{{ p.email }}</a></p>
 <p class="links">{% for k in p.links %}<a href="{{ k.url | escape }}" rel="me">{% if k.icon %}{% assign ic = 'icon-' | append: k.icon | append: '.svg' %}{% include {{ ic }} %}{% endif %}{{ k.label | escape }}</a> {% endfor %}</p>
 </div>
 <p class="copy">{{ p.name | escape }} · {{ p.affiliation[l] | escape }} · {{ p.place[l] | escape }}</p>
