@@ -1,8 +1,10 @@
 # Líneas de investigación. "publications" enlaza con los id de publications.yml.
 - title: { es: Transmisión de choques macroeconómicos, en: Transmission of macroeconomic shocks }
   text:
-    es: Cómo los choques de Estados Unidos y los precios del petróleo llegan a la actividad económica de México y de la región, y qué sincroniza los ciclos económicos de América del Norte.
-    en: How US shocks and oil prices reach economic activity in Mexico and the wider region, and what synchronizes business cycles across North America.
+    es: > 
+      Analizo la transmisión de choques macroeconómicos de distinta naturaleza y sus efectos sobre las economías. Mi investigación aborda dos vertientes: la propagación internacional de los choques originados en Estados Unidos entre países y bloques comerciales, y los efectos de las fluctuaciones de los precios del petróleo sobre la actividad económica de México."
+    en: >
+      I analyze the transmission of different types of macroeconomic shocks and their effects on economies. My research focuses on two areas: the international propagation of shocks originating in the United States across countries and trade blocs, and the effects of oil price fluctuations on economic activity in Mexico.
   publications: [articulo-2025-1, articulo-2024-4, articulo-2022-1, articulo-2021-1, capitulo-2021-3, proyecto-2027-1]
 - title: { es: Integración financiera regional, en: Regional financial integration }
   text:
