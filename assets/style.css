@@ -57,7 +57,7 @@ background-image:linear-gradient(90deg,#fff5 0 8%,#fff0 22% 70%,#0003);box-shado
 
 .big{font:400 1.25rem/1.5 SiteSerif,Georgia,serif}
 .about,.line{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:14px 40px}
-.about .big{margin:0;font-size:clamp(1.25rem,2.2vw,1.55rem)}
+.about .big{margin:0;text-align:justify;-webkit-hyphens:auto;hyphens:auto;hyphenate-limit-chars:8 4 4;font-size:clamp(1.25rem,2.2vw,1.55rem)}
 .about{grid-template-columns:minmax(0,3fr) 230px minmax(0,7fr)}.about img{border-radius:3px;width:100%;height:auto}
 .lines{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px 48px;margin-top:24px}
 .split{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:40px 72px}
