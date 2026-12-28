@@ -22,7 +22,7 @@
   type: article
   lang: en
   title: { es: "Regional blocs and the transmission of US shocks: A GVAR modeling approach", en: "Regional blocs and the transmission of US shocks: A GVAR modeling approach" }
-  spine: { es: "Bloques y choques", en: "Blocs and US shocks" }
+  spine: { es: "Transmisión de choques", en: "Shock transmission" }
   authors: { es: "Anguiano Pita, J.E. y Ruiz Porras, A.", en: "Anguiano Pita, J.E. and Ruiz Porras, A." }
   year: 2025
   journal: "Journal of Globalization and Development"
@@ -49,7 +49,7 @@
   type: article
   lang: es
   title: { es: "La integración de los mercados bursátiles de América Latina antes y durante la pandemia de la COVID-19", en: "Latin American stock market integration before and during the COVID-19 pandemic" }
-  spine: { es: "Bolsas de América Latina", en: "Latin American stocks" }
+  spine: { es: "Integración financiera AL", en: "Financial integration LA" }
   authors: "Anguiano Pita, J.E."
   year: 2024
   journal: "Revista de Análisis Económico"
@@ -63,7 +63,7 @@
   type: article
   lang: es
   title: { es: "Economías de los estados del occidente de México y COVID-19", en: "The western state economies of Mexico and COVID-19" }
-  spine: { es: "Occidente de México", en: "Western Mexico" }
+  spine: { es: "Occidente de México (COVID)", en: "Western Mexico (COVID)" }
   authors: { es: "Ruiz Porras, A. y Anguiano Pita, J.E.", en: "Ruiz Porras, A. and Anguiano Pita, J.E." }
   year: 2024
   journal: "Revista de Economía Pública Local"
@@ -89,7 +89,7 @@
   type: article
   lang: es
   title: { es: "Determinantes de la sincronización de los ciclos económicos en América del Norte", en: "Determinants of business cycle synchronization in North America" }
-  spine: { es: "Ciclos económicos", en: "Business cycles" }
+  spine: { es: "Ciclos económicos en T-MEC", en: "Business cycles in the USMCA" }
   authors: { es: "Anguiano Pita, J.E. y Ruiz Porras, A.", en: "Anguiano Pita, J.E. and Ruiz Porras, A." }
   year: 2022
   journal: "Estudios de Economía"
@@ -102,7 +102,7 @@
   type: article
   lang: es
   title: { es: "Los precios del petróleo y la actividad económica en México", en: "Oil prices and economic activity in Mexico" }
-  spine: { es: "Petróleo y actividad", en: "Oil and activity" }
+  spine: { es: "Petróleo y actividad económica (MX)", en: "Oil and economic activity (MX)" }
   authors: { es: "Ruiz Porras, A. y Anguiano Pita, J.E.", en: "Ruiz Porras, A. and Anguiano Pita, J.E." }
   year: 2021
   journal: "Ensayos. Revista de Economía"
@@ -115,7 +115,7 @@
   type: article
   lang: es
   title: { es: "Desarrollo financiero y crecimiento económico en América del Norte", en: "Financial development and economic growth in North America" }
-  spine: { es: "Finanzas y crecimiento", en: "Finance and growth" }
+  spine: { es: "Finanzas y crecimiento (TMEC)", en: "Finance and growth (USMCA)" }
   authors: { es: "Anguiano Pita, J.E. y Ruiz Porras, A.", en: "Anguiano Pita, J.E. and Ruiz Porras, A." }
   year: 2020
   journal: "Revista Finanzas y Política Económica"
@@ -128,7 +128,7 @@
   type: article
   lang: es
   title: { es: "Dinámicas e integración de los mercados financieros de los países del TLCAN", en: "Market dynamics and integration of the financial markets of the NAFTA countries" }
-  spine: { es: "Mercados del TLCAN", en: "NAFTA markets" }
+  spine: { es: "Mercados financiero del TLCAN", en: "NAFTA financial markets" }
   authors: { es: "Anguiano Pita, J.E. y Ruiz Porras, A.", en: "Anguiano Pita, J.E. and Ruiz Porras, A." }
   year: 2020
   journal: "Lecturas de Economía"
@@ -141,7 +141,7 @@
   type: article
   lang: es
   title: { es: "La integración financiera de la región del TLCAN: un análisis de los mercados monetarios, cambiarios y bursátiles", en: "Financial market integration in the NAFTA region: an analysis of the money, currency and stock markets" }
-  spine: { es: "Integración financiera", en: "Financial integration" }
+  spine: { es: "Integración financiera (TLCAN)", en: "Financial integration (NAFTA)" }
   authors: { es: "Ruiz Porras, A. y Anguiano Pita, J.E.", en: "Ruiz Porras, A. and Anguiano Pita, J.E." }
   year: 2019
   journal: "Análisis Económico"
@@ -167,7 +167,7 @@
   type: chapter
   lang: en
   title: { es: "Long-Term Financial Integration in North America: A Rolling-Window Spearman Correlation Analysis", en: "Long-Term Financial Integration in North America: A Rolling-Window Spearman Correlation Analysis" }
-  spine: { es: "Integración de largo plazo", en: "Long-term integration" }
+  spine: { es: "Integración financiera (largo plazo)", en: "Long-term financial integration" }
   authors: { es: "Anguiano Pita, J.E. y Ruiz Porras, A.", en: "Anguiano Pita, J.E. and Ruiz Porras, A." }
   year: 2027
   editors: { es: "A. Ruiz Porras y A.I. Castañeda Sabido (Eds.)", en: "A. Ruiz Porras and A.I. Castañeda Sabido (Eds.)" }
@@ -190,7 +190,7 @@
   type: chapter
   lang: es
   title: { es: "¿Existe integración financiera en América del Norte? Evidencia de causalidad mediante ventanas recursivas", en: "Is there financial integration in North America? Evidence from recursive window causality tests" }
-  spine: { es: "Causalidad financiera", en: "Financial causality" }
+  spine: { es: "PDI y causalidad", en: "UIP y causalidad" }
   authors: { es: "Anguiano Pita, J.E. y Ruiz Porras, A.", en: "Anguiano Pita, J.E. and Ruiz Porras, A." }
   year: 2026
   editors: { es: "A. Ruiz Porras, J.E. Anguiano Pita y N. García Vázquez (Eds.)", en: "A. Ruiz Porras, J.E. Anguiano Pita and N. García Vázquez (Eds.)" }
