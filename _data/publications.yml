@@ -190,7 +190,7 @@
   type: chapter
   lang: es
   title: { es: "¿Existe integración financiera en América del Norte? Evidencia de causalidad mediante ventanas recursivas", en: "Is there financial integration in North America? Evidence from recursive window causality tests" }
-  spine: { es: "PDI y causalidad", en: "UIP y causalidad" }
+  spine: { es: "Integración financiera (causalidad)", en: "Financial integration (UIP & causality)" }
   authors: { es: "Anguiano Pita, J.E. y Ruiz Porras, A.", en: "Anguiano Pita, J.E. and Ruiz Porras, A." }
   year: 2026
   editors: { es: "A. Ruiz Porras, J.E. Anguiano Pita y N. García Vázquez (Eds.)", en: "A. Ruiz Porras, J.E. Anguiano Pita and N. García Vázquez (Eds.)" }
@@ -254,7 +254,7 @@
   type: chapter
   lang: es
   title: { es: "Desempeño económico desigual tras la pandemia de COVID-19: las experiencias de Jalisco y el Estado de México", en: "Unequal economic performance after COVID-19: the experiences of Jalisco and the State of Mexico" }
-  spine: { es: "Jalisco y Edomex", en: "Jalisco and Edomex" }
+  spine: { es: "Desempeño macroeconómico subnacional (COVID)", en: "Subnational macroeconomic performance (COVID)" }
   authors: { es: "Anguiano Pita, J.E. y Ruiz Porras, A.", en: "Anguiano Pita, J.E. and Ruiz Porras, A." }
   year: 2024
   editors: { es: "P. Mejía-Reyes y C. Cadena-Inostroza (Coords.)", en: "P. Mejía-Reyes and C. Cadena-Inostroza (Coords.)" }
@@ -267,7 +267,7 @@
   type: chapter
   lang: es
   title: { es: "La investigación econométrica mediante paneles de datos para México", en: "Panel data econometric research on Mexico" }
-  spine: { es: "Paneles de datos", en: "Panel data" }
+  spine: { es: "Econometría de panel en México", en: "Panel data econometrics in México" }
   authors: { es: "Ruiz Porras, A. y Anguiano Pita, J.E.", en: "Ruiz Porras, A. and Anguiano Pita, J.E." }
   year: 2023
   editors: { es: "L. Plata Pérez y M. Rojas Romero (Eds.)", en: "L. Plata Pérez and M. Rojas Romero (Eds.)" }
@@ -279,7 +279,7 @@
   type: chapter
   lang: es
   title: { es: "Una comparación entre el desarrollo económico nacional y el jalisciense", en: "A comparison between national and Jalisco's economic development" }
-  spine: { es: "México y Jalisco", en: "Mexico and Jalisco" }
+  spine: { es: "Desarrollo económico en Jalisco", en: "Jalisco's economic development" }
   authors: { es: "Ruiz Porras, A., Anguiano Pita, J.E. y García Vázquez, N.", en: "Ruiz Porras, A., Anguiano Pita, J.E. and García Vázquez, N." }
   year: 2023
   editors: { es: "D. Gómez Álvarez-Pérez, C.I. Moreno Arellano y M.E. Jaramillo-Molina (Coords.)", en: "D. Gómez Álvarez-Pérez, C.I. Moreno Arellano and M.E. Jaramillo-Molina (Coords.)" }
@@ -306,7 +306,7 @@
   type: chapter
   lang: es
   title: { es: "Desarrollo financiero, apertura comercial y crecimiento económico en América del Norte", en: "Financial development, trade openness and economic growth in North America" }
-  spine: { es: "Apertura comercial", en: "Trade openness" }
+  spine: { es: "Desarrollo financiero (TLCAN)", en: "Financial development (NAFTA)" }
   authors: { es: "Ruiz Porras, A. y Anguiano Pita, J.E.", en: "Ruiz Porras, A. and Anguiano Pita, J.E." }
   year: 2021
   editors: { es: "V.H. Gualajara Estrada y A. Ruiz Porras (Eds.)", en: "V.H. Gualajara Estrada and A. Ruiz Porras (Eds.)" }
